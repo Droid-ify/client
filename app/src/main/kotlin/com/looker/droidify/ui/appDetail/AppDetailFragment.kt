@@ -114,7 +114,7 @@ class AppDetailFragment() : ScreenFragment(), AppDetailAdapter.Callbacks {
     private val downloadConnection = Connection(
         serviceClass = DownloadService::class.java,
         onBind = { _, binder ->
-            lifecycleScope.launch {
+            viewLifecycleOwner.lifecycleScope.launch {
                 binder.downloadState.collect(::updateDownloadState)
             }
         },
@@ -339,10 +339,10 @@ class AppDetailFragment() : ScreenFragment(), AppDetailAdapter.Callbacks {
         isActionVisible: Boolean = (recyclerView?.layoutManager as LinearLayoutManager)
             .findFirstVisibleItemPosition() == 0,
     ) {
-        toolbar.title = if (isActionVisible) {
-            getString(stringRes.application)
-        } else {
+        toolbar.title = if (!isActionVisible) {
             products.firstOrNull()?.first?.name ?: getString(stringRes.application)
+        } else {
+            null
         }
         val (actions, primaryAction) = actions
         val displayActions = actions.updateAsMutable {
