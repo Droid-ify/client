@@ -257,4 +257,23 @@
     <string name="home_screen_swiping_DESC">左右橫掃轉換頁面</string>
     <string name="promotes_non_free_network_services">推廣或完全依賴某一非自由嘅網絡服務</string>
     <string name="source_code_no_longer_available">唔再提供原始碼</string>
+    <string name="already_exists">現成已經有囉喎</string>
+    <string name="available">貨比貨</string>
+    <string name="import_settings_title">匯入心頭好同埋設定</string>
+    <string name="import_settings_DESC">由檔案度匯入設定同埋心頭好</string>
+    <string name="export_settings_title">匯出心頭好同埋設定</string>
+    <string name="export_settings_DESC">匯出設定同埋心頭好落檔案度</string>
+    <string name="favourites">心頭好</string>
+    <string name="has_advertising">內含廣告</string>
+    <string name="recently_updated">最近出咗更新</string>
+    <string name="signed_using_unsafe_algorithm">用不安全嘅演算法簽署</string>
+    <string name="switch_to_default_installer">轉用預設</string>
+    <string name="tracks_or_reports_your_activity">會追蹤或報告您嘅活動</string>
+    <string name="ignore_signature">無視簽署驗證</string>
+    <string name="ignore_signature_summary">安裝 app 時漠視簽署驗證</string>
+    <string name="contains_nsfw">內容老細發威注意</string>
+    <string name="rb_what_is">可重現構建係乜東東？</string>
+    <string name="rb_info">若然一個構建可重現，即係話佢提供嘅 apk 的而且確係由供給嘅原始碼建置出嚟，冇花冇假</string>
+    <string name="download_statistics_summary">由 IzzyOnDroid 度提取並顯示每月下載次數。停用就會清除現有嘅下載統計。</string>
+    <string name="reproducibility_logs_summary">由 IzzyOnDroid 度提取並顯示可重現構建驗證記錄檔。停用就會清除現有嘅可重現記錄檔。</string>
 </resources>
