@@ -9,7 +9,7 @@
     <string name="author_website">著作人網站</string>
     <string name="auto_update">自動更新啲 app</string>
     <string name="auto_update_apps">自動安裝啲更新</string>
-    <string name="bug_tracker">崎史追查</string>
+    <string name="bug_tracker">查崎史</string>
     <string name="cancel">取消</string>
     <string name="cannot_open_link">開唔到條拎</string>
     <string name="cant_edit_sync_DESC">同步進行中，改唔到存庫</string>
@@ -29,8 +29,8 @@
     <plurals name="days">
         <item quantity="other">%d 日</item>
     </plurals>
-    <string name="delete">刪除</string>
-    <string name="delete_repository_DESC">係咪要刪除個存庫？</string>
+    <string name="delete">剷走佢</string>
+    <string name="delete_repository_DESC">係咪要剷走個存庫？</string>
     <string name="description">描述</string>
     <string name="details">詳細</string>
     <string name="donate">課金</string>
@@ -70,7 +70,7 @@
     <string name="socket_error_DESC">伺服器未有提供新封包</string>
     <string name="connection_error_DESC">連接唔到伺服器</string>
     <string name="http_proxy">HTTP 代理伺服器</string>
-    <string name="ignore_all_updates">新嘅版本都話之得佢</string>
+    <string name="ignore_all_updates">有新版本都話之得佢</string>
     <string name="ignore_this_update">呢個版本就話之得佢</string>
     <string name="incompatible_api_DESC_FORMAT">您嘅 %1$s (API 版本 %2$d) 恕未支援。%3$s</string>
     <string name="incompatible_api_max_DESC_FORMAT">最高 API 版本為 %d</string>
@@ -172,7 +172,7 @@
     <string name="select_mirror">揀一個鏡像</string>
     <string name="settings">設定</string>
     <string name="share">分享</string>
-    <string name="show_more">騷埋佢</string>
+    <string name="show_more">睇埋佢</string>
     <string name="show_older_versions">騷埋舊啲嘅版本</string>
     <string name="signature_FORMAT">簽署 %s</string>
     <string name="size">幾大</string>
@@ -238,10 +238,10 @@
     <string name="downloading_download_stats">下載緊下載統計</string>
     <string name="reproducibility_logs">可重現記錄檔</string>
     <string name="custom_buttons">自訂掣</string>
-    <string name="custom_button_url">URL 範本</string>
+    <string name="custom_button_url">URL 樣辦</string>
     <string name="custom_button_url_hint">https://example.com/{{package_name}}</string>
     <string name="custom_button_url_description">用 {{package_name}}、{{app_name}} 又或者 {{author_name}} 做填充</string>
-    <string name="custom_button_templates">範本</string>
+    <string name="custom_button_templates">樣辦</string>
     <string name="custom_button_icon">公仔</string>
     <string name="scan_qr_code">掃描二維碼</string>
     <string name="qr_camera_permission_required">須要相機權限至能夠掃描二維碼</string>
@@ -281,7 +281,7 @@
     <string name="custom_button_add">整多粒掣</string>
     <string name="custom_button_edit">執過粒掣</string>
     <string name="custom_button_label">牌面</string>
-    <string name="custom_button_delete_confirmation">係咪要刪除「%1$s」粒掣？</string>
+    <string name="custom_button_delete_confirmation">係咪要剷走「%1$s」粒掣？</string>
     <string name="custom_buttons_export">匯出啲掣</string>
     <string name="custom_buttons_import">匯入啲掣</string>
     <string name="custom_buttons_imported">自訂掣匯入咗</string>
