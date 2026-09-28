@@ -276,4 +276,13 @@
     <string name="rb_info">若然一個構建可重現，即係話佢提供嘅 apk 的而且確係由供給嘅原始碼建置出嚟，冇花冇假</string>
     <string name="download_statistics_summary">由 IzzyOnDroid 度提取並顯示每月下載次數。停用就會清除現有嘅下載統計。</string>
     <string name="reproducibility_logs_summary">由 IzzyOnDroid 度提取並顯示可重現構建驗證記錄檔。停用就會清除現有嘅可重現記錄檔。</string>
+    <string name="custom_buttons_description">喺 app 詳細入面打造七海專班，捩手勾結各路外部服務</string>
+    <string name="custom_buttons_section">App 詳細隨意拎</string>
+    <string name="custom_button_add">整多粒掣</string>
+    <string name="custom_button_edit">執過粒掣</string>
+    <string name="custom_button_label">牌面</string>
+    <string name="custom_button_delete_confirmation">係咪要刪除「%1$s」粒掣？</string>
+    <string name="custom_buttons_export">匯出啲掣</string>
+    <string name="custom_buttons_import">匯入啲掣</string>
+    <string name="custom_buttons_imported">自訂掣匯入咗</string>
 </resources>
