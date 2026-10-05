@@ -1,0 +1,50 @@
+- Pêwîstiya sepanê bi jinûve sazkirinê heye (Ev bi tevahî şaşetiyê min e, bibore)
+- Niha piştgiriya Android 13 tê kirin
+- Îkona bi rûkar a Android 13 tevlî bike
+- Hinek anîmasiyon û guhertinên din ên UI/UX çareser bike
+- Pakirina pêşbîrê çareser bike
+- Rengê benda tevgerê çareser bike
+- "Berdest" -> "Vekolîne" biguhêrîne
+- "Koda çavkaniyê" li beşa `Girêdan` hate tevlîkirin
+- Sazkerê Root/Shizuku çareser bike (Sazkerê Shizuku niha bi rastî pir bi şaşetî ye)
+- Têkçûna rastehatî ya dema vegera sepanê çareser bike
+- Embara Alefvanoon rake
+- Daxwaza ducarî ya ji bo sazkirinê çareser bike
+- Sernavê sepanê wê were nîşandan ku pêwist be sepan were rojanekirin
+- Bişkoka "Bişemtîne jorê" tevlî bike
+- Zimanên hatine tevlîkirin:
+      Bengalî
+      Ketelanî
+      Kirwatî
+      Galîsî
+      Îbranî
+      Japonî
+      Litwanî
+      Odiya
+      Swêdî
+- Zimanên hatine rojanekirin:
+      Erebî
+      Bulgarî
+      Çînî (Hêsankirî)
+      Çînî (Kevneşopî)
+      Çekî
+      Fînî
+      Fransî
+      Galîsî
+      Elmanî
+      Yûnanî
+      Hindî
+      Mecarî
+      Îtalî
+      Norwêcî (Bokmal)
+      Farisî
+      Polendî
+      Portexalî
+      Portexalî (Brazîl)
+      Rûsî
+      Spanî
+      Tagalogî
+      Tirkî
+      Ukranî
+- Pêvekan rojane bike
+- Hinek kodan pak bike

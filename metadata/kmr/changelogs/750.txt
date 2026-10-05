@@ -1,0 +1,14 @@
+Hate çareserkirin:
+
+- Hêdîbûn û têkçûnên destpêkirina yekem
+- Pirsgirêkên sazkerê
+- UI ya hûrgiliya sepanê
+
+Hate guhertin:
+
+- Agahdariyên têkçûna hevdemkirinê yên çêtir
+- Pêbaweriya torê ya çêtir
+- Xwendina daneyên sepanê
+- Guhertinên wergerê
+
+Tomara guhertinan a tevahî: https://github.com/Droid-ify/client/releases/tag/v0.7.5

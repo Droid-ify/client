@@ -1,0 +1,28 @@
+Hate tevlîkirin:
+- Qutîk ji bo nîşandana cihê hindik (daxistinê asteng dike)
+- UserAgent, ji bo pêşvebirên embarê
+- Gelek Embarên Nû
+- Vebijêrk ji bo Paşguhkirina Pejirandina Îmzeya Sepanê (Hişyarî)
+- Piştgiriya Paşve ya Pêşbînî (Spas ji @First Last re)
+- Piştgiriya RTL ya Çêtir
+- Şiyana vekirina agahiyên sepanê ji Sazkariyên Androidê (Spas ji @jonas-w re)
+- Pêşbîra wêneyê di nav 7 rojan de tê pakirin
+
+Hate çareserkirin:
+- Qutîka Gihîştina Paşrûyê ya dubare xuya dibe
+- Berfirehkirina Konteynira Dîmendergirtinê
+- Hin rêzkirinên nivîsê
+- Agahdariya hevdemkirina 0B/0B
+- Heke agahdarî neçalak bin, rojanekirina xweber naxebite
+
+Hate guhertin:
+- SDK ya Armanc 34 -> 35
+- Binesaziya Daneyên Vebijêrkan (hêsan dike ku mîhengên nû lê zêde bibin)
+- Agahdariyên Sazkirinê yên Çêtir
+
+Hate rakirin:
+- Veguhêziyên dîmendergirtinê
+
+Pêşxistin:
+- Performansa daxistinê
+- Performansa Sazkerê Shizuku

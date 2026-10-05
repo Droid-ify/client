@@ -1,0 +1,12 @@
+- Sazkerê Shizuku tevlî bike
+- Guhertoya kêmtirîn a Androidê derxîne Android 6
+- "Kêmtir nîşan bide" çareser bike (#15)
+- Formata dîrokê ya herêmî (#24)
+- Embara UnifiedPush rake (#23)
+- Sernavê nû yê zanyariyên sepanê
+- Benda jorîn gloverkirî ye
+- Agahdarî wê rûpela sepanê veke
+- Daxînerê sivik
+- Pêşbîrê vegerîne ji bo rizgarkirina daneyan
+- Piştgiriya Edge-to-Edge rake (#27)
+- Hinek pêşxistinên biçûk

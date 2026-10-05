@@ -1,0 +1,12 @@
+Nû:
+- ŞIKESTIN: Piştrastkirina îmzeya SHA256
+- Çalakiyên Kesane
+- Li ser têkçûna hevdemkirinê hûrgiliyên şaşetiyê jê bigire
+- Piştî sazkirinê vebijêrka APK'yê jê bibe
+
+Hate çareserkirin:
+- Rewşa asêbûyî ya "Tê sazkirin" û mantiqê sazkerê Shizuku
+- Têkçûnên cûrbecûr
++ zêdetir
+
+Tomara guhertinan a tevahî: https://github.com/Droid-ify/client/releases/latest
