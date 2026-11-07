@@ -282,4 +282,7 @@
     <string name="download_statistics_summary">Ambil dan tampilkan jumlah unduhan bulanan dari IzzyOnDroid. Menonaktifkan fitur ini akan menghapus statistik unduhan yang ada.</string>
     <string name="reproducibility_logs">Log Reproduksibilitas</string>
     <string name="reproducibility_logs_summary">Ambil dan tampilkan log verifikasi build yang dapat direproduksi dari IzzyOnDroid. Menonaktifkan fitur ini akan menghapus log reproduksibilitas yang ada.</string>
+    <string name="scan_qr_code">Pindai Kode QR</string>
+    <string name="qr_camera_permission_required">Izin kamera diperlukan untuk memindai kode QR</string>
+    <string name="qr_scan_failed">Gagal memindai kode QR</string>
 </resources>
