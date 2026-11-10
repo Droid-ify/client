@@ -157,7 +157,7 @@
     <string name="version">Versione</string>
     <string name="version_FORMAT">Versione %s</string>
     <string name="versions">Versioni</string>
-    <string name="waiting_to_start_download">In attesa dell’inizio dello scaricamento…</string>
+    <string name="waiting_to_start_download">Scaricamento accodato…</string>
     <string name="whats_new">Novità</string>
     <string name="website">Sito web del progetto</string>
     <string name="prefs_language_title">Lingua</string>
@@ -190,7 +190,7 @@
     <string name="force_clean_up">Pulizia forzata</string>
     <string name="enable_repo">Abilita repository</string>
     <string name="installing">Installazione</string>
-    <string name="waiting_to_start_installation">In attesa di avviare l’installazione…</string>
+    <string name="waiting_to_start_installation">Installazione accodata…</string>
     <string name="auto_update">Aggiornamento automatico delle app</string>
     <string name="auto_update_apps">Installa automaticamente gli aggiornamenti</string>
     <string name="has_non_free_components">Ha componenti non liberi</string>
@@ -278,4 +278,6 @@
     <string name="custom_buttons_export">Esporta bottoni</string>
     <string name="custom_buttons_import">Importa bottoni</string>
     <string name="custom_buttons_imported">Bottoni personalizzati importati</string>
+    <string name="proxy_restart_required">Riavvio necessario per applicare le modifiche.</string>
+    <string name="tap_to_resume_updates">Apri l\'app per riprendere gli aggiornamenti</string>
 </resources>
