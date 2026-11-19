@@ -1,3 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="action_failed">การดำเนินการล้มเหลว</string>
+    <string name="add_repository">เพิ่มคลัง</string>
+    <string name="address">ที่อยู่</string>
+    <string name="all_applications">แอปทั้งหมด</string>
+    <string name="all_applications_up_to_date">แอปทั้งหมดของคุณได้รับการอัปเดตแล้ว</string>
+    <string name="already_exists">มีอยู่แล้ว</string>
 </resources>
