@@ -26,9 +26,13 @@ import com.looker.droidify.model.Repository
 import com.looker.droidify.network.DataSize
 import com.looker.droidify.network.Downloader
 import com.looker.droidify.network.NetworkResponse
+import com.looker.droidify.network.NetworkResponse.Error.ConnectionTimeout
+import com.looker.droidify.network.NetworkResponse.Error.Http
+import com.looker.droidify.network.NetworkResponse.Error.IO
+import com.looker.droidify.network.NetworkResponse.Error.SocketTimeout
+import com.looker.droidify.network.NetworkResponse.Error.Unknown
 import com.looker.droidify.network.header.authentication
 import com.looker.droidify.network.percentBy
-import com.looker.droidify.network.validation.ValidationResult
 import com.looker.droidify.utility.common.Constants
 import com.looker.droidify.utility.common.SdkCheck
 import com.looker.droidify.utility.common.cache.Cache
@@ -218,9 +222,7 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
             val promoted = startForegroundSafe(
                 id = Constants.NOTIFICATION_ID_DOWNLOADING,
                 notification = stateNotificationBuilder
-                    .setContentTitle(getString(stringRes.downloading_FORMAT, ""))
-                    .setContentText(getString(stringRes.connecting))
-                    .setProgress(1, 0, true)
+                    .setContentTitle(getString(stringRes.connecting))
                     .build(),
             )
             if (!promoted) {
@@ -253,7 +255,7 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
     private fun showErrorNotification(
         task: Task,
         titleRes: Int,
-        description: String?,
+        description: String,
     ) {
         val intent = Intent(this, MainActivity::class.java)
             .setAction(Intent.ACTION_VIEW)
@@ -453,39 +455,43 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
 
             when (response) {
                 is NetworkResponse.Success -> {
-                    val releaseValidator = ReleaseFileValidator(
-                        context = this@DownloadService,
+                    val result = validatePackage(
+                        file = target,
+                        hash = task.release.hash,
+                        signature = task.release.signature,
                         packageName = task.packageName,
-                        release = task.release,
+                        versionCode = task.release.versionCode,
+                        permissions = task.release.permissions,
                     )
-                    val result = releaseValidator.validate(target)
                     if (result is ValidationResult.Invalid) {
                         target.delete()
                         updateCurrentState(State.Error(task.packageName))
-                        showErrorNotification(task, could_not_validate_FORMAT, result.message)
-                        return@launch
+                        showErrorNotification(
+                            task = task,
+                            titleRes = could_not_validate_FORMAT,
+                            description = getString(result.message),
+                        )
+                    } else {
+                        val releaseFile = Cache.getReleaseFile(
+                            this@DownloadService,
+                            task.release.cacheFileName,
+                        )
+                        target.renameTo(releaseFile)
+                        publishSuccess(task)
                     }
-                    val releaseFile = Cache.getReleaseFile(
-                        this@DownloadService,
-                        task.release.cacheFileName,
-                    )
-                    target.renameTo(releaseFile)
-                    publishSuccess(task)
                 }
 
                 is NetworkResponse.Error -> {
                     updateCurrentState(State.Error(task.packageName))
                     val description = when (response) {
-                        is NetworkResponse.Error.ConnectionTimeout -> getString(connection_error_DESC)
-
-                        is NetworkResponse.Error.Http -> {
+                        is ConnectionTimeout -> getString(connection_error_DESC)
+                        is IO -> getString(io_error_DESC)
+                        is SocketTimeout -> getString(socket_error_DESC)
+                        is Unknown -> getString(unknown_error_DESC)
+                        is Http -> {
                             target.delete()
                             getString(http_error_DESC, "HTTP ${response.statusCode}")
                         }
-
-                        is NetworkResponse.Error.IO -> getString(io_error_DESC)
-                        is NetworkResponse.Error.SocketTimeout -> getString(socket_error_DESC)
-                        is NetworkResponse.Error.Unknown -> getString(unknown_error_DESC)
                     }
                     showErrorNotification(task, could_not_download_FORMAT, description)
                 }

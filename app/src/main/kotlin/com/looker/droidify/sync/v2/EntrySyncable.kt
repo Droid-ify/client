@@ -5,7 +5,6 @@ import android.util.Log
 import com.looker.droidify.data.model.Repo
 import com.looker.droidify.network.Downloader
 import com.looker.droidify.network.percentBy
-import com.looker.droidify.network.validation.invalid
 import com.looker.droidify.sync.JsonParser
 import com.looker.droidify.sync.SyncState
 import com.looker.droidify.sync.Syncable
@@ -53,10 +52,10 @@ class EntrySyncable(
                 with(jar.toJarScope<Entry>()) {
                     val output = json()
                     val jarFingerprint = fingerprint
-                        ?: invalid("Jar entry does not contain a fingerprint")
+                        ?: error("Jar entry does not contain a fingerprint")
 
                     if (repo.fingerprint != null && !repo.fingerprint.assert(jarFingerprint)) {
-                        invalid("Expected fingerprint: ${repo.fingerprint}, Actual fingerprint: $jarFingerprint")
+                        error("Expected fingerprint: ${repo.fingerprint}, Actual fingerprint: $jarFingerprint")
                     }
 
                     (repo.fingerprint ?: jarFingerprint) to output
