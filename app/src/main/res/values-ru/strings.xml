@@ -52,7 +52,7 @@
     <string name="incompatible_api_min_DESC_FORMAT">Минимальная версия API - %d</string>
     <string name="incompatible_features_DESC">Отсутствующие функции</string>
     <string name="incompatible_older_DESC">Эта версия старше, чем установленная на вашем устройстве</string>
-    <string name="incompatible_platforms_DESC_FORMAT">Ваша архитектура %1$s не поддерживается. Поддерживаемые архитектуры: %2$s.</string>
+    <string name="incompatible_platforms_DESC_FORMAT">Ваша архитектура %1$s не поддерживается. Поддерживаемые архитектуры: %2$s</string>
     <string name="incompatible_signature_DESC">Эта версия подписана другой подписью, чем установленная на вашем устройстве</string>
     <string name="incompatible_version">Несовместимая версия</string>
     <string name="incompatible_versions">Несовместимые версии</string>
@@ -228,7 +228,7 @@
     <string name="uninstalled_application">Удалено</string>
     <string name="insufficient_storage">Недостаточно места</string>
     <string name="insufficient_storage_DESC">Недостаточно свободного места для установки данного приложения</string>
-    <string name="error_shizuku_service_unavailable">Shizuku/Sui не работает</string>
+    <string name="error_shizuku_service_unavailable">Сервис Shizuku/Sui не работает</string>
     <string name="error_shizuku_not_running_DESC">Служба Shizuku/Sui не запущена</string>
     <string name="error_shizuku_not_granted">Разрешение Shizuku/Sui отсутствует</string>
     <string name="error_shizuku_not_granted_DESC">Разрешение для службы Shizuku/Sui не предоставлено</string>
