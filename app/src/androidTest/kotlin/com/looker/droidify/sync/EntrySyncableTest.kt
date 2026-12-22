@@ -5,14 +5,18 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.looker.droidify.data.model.Fingerprint
 import com.looker.droidify.data.model.Repo
-import com.looker.droidify.network.validation.invalid
 import com.looker.droidify.sync.common.Izzy
 import com.looker.droidify.sync.common.assets
 import com.looker.droidify.sync.common.benchmark
-import com.looker.droidify.sync.common.downloadIndex
+import com.looker.droidify.sync.common.download
 import com.looker.droidify.sync.v2.EntrySyncable
 import com.looker.droidify.sync.v2.model.Entry
 import com.looker.droidify.sync.v2.model.IndexV2
+import com.looker.droidify.utility.common.cache.Cache
+import kotlin.system.measureTimeMillis
+import kotlin.test.assertContentEquals
+import kotlin.test.assertEquals
+import kotlin.test.fail
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.runTest
@@ -21,10 +25,7 @@ import kotlinx.serialization.json.decodeFromStream
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-import kotlin.system.measureTimeMillis
-import kotlin.test.assertContentEquals
-import kotlin.test.assertEquals
-import kotlin.test.fail
+import com.looker.droidify.sync.v1.Entry as EntryType
 
 @RunWith(AndroidJUnit4::class)
 class EntrySyncableTest {
@@ -75,20 +76,16 @@ class EntrySyncableTest {
     @Test
     fun benchmark_entry_parser() = runTest(dispatcher) {
         val output = benchmark(10) {
-            val file = FakeDownloader.downloadIndex(
-                context = context,
-                repo = repo,
-                fileName = "izzy",
-                url = "entry.jar",
-            )
+            val file = Cache.getIndexFile(context, "repo_${repo.id}_izzy")
+            FakeDownloader.download(file, repo, EntryType)
             measureTimeMillis {
                 with(file.toJarScope<Entry>()) {
                     val output = json()
                     val jarFingerprint =
-                        fingerprint ?: invalid("Jar entry does not contain a fingerprint")
+                        fingerprint ?: error("Jar entry does not contain a fingerprint")
 
                     if (repo.fingerprint != null && !repo.fingerprint!!.assert(jarFingerprint)) {
-                        invalid("Expected fingerprint: ${repo.fingerprint}, Actual fingerprint: $jarFingerprint")
+                        error("Expected fingerprint: ${repo.fingerprint}, Actual fingerprint: $jarFingerprint")
                     }
 
                     (repo.fingerprint ?: jarFingerprint) to output

@@ -5,16 +5,20 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.looker.droidify.data.model.Repo
 import com.looker.droidify.sync.common.Izzy
+import com.looker.droidify.sync.common.assetFile
 import com.looker.droidify.sync.common.benchmark
-import com.looker.droidify.sync.common.downloadIndex
+import com.looker.droidify.sync.common.download
 import com.looker.droidify.sync.common.toV2
+import com.looker.droidify.sync.v1.V1
 import com.looker.droidify.sync.v1.V1Syncable
+import com.looker.droidify.sync.v1.V2
 import com.looker.droidify.sync.v1.model.IndexV1
 import com.looker.droidify.sync.v2.model.FileV2
 import com.looker.droidify.sync.v2.model.IndexV2
 import com.looker.droidify.sync.v2.model.MetadataV2
 import com.looker.droidify.sync.v2.model.PackageV2
 import com.looker.droidify.sync.v2.model.VersionV2
+import com.looker.droidify.utility.common.cache.Cache
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.runTest
@@ -53,7 +57,8 @@ class V1SyncableTest {
 
     @Test
     fun benchmark_v1_parser() = runTest(dispatcher) {
-        val file = FakeDownloader.downloadIndex(context, repo, "izzy", "index-v1.jar")
+        val file = Cache.getIndexFile(context, "repo_${repo.id}_izzy")
+        FakeDownloader.download(file, repo, V1)
         val output = benchmark(10) {
             measureTimeMillis {
                 with(file.toJarScope<IndexV1>()) { json() }
@@ -64,8 +69,10 @@ class V1SyncableTest {
 
     @Test
     fun benchmark_v1_vs_v2_parser() = runTest(dispatcher) {
-        val v1File = FakeDownloader.downloadIndex(context, repo, "izzy-v1", "index-v1.jar")
-        val v2File = FakeDownloader.downloadIndex(context, repo, "izzy-v2", "index-v2.json")
+        val v1File = Cache.getIndexFile(context, "repo_${repo.id}_izzy-v1")
+        FakeDownloader.download(v1File, repo, V1)
+        val v2File = Cache.getIndexFile(context, "repo_${repo.id}_izzy-v2")
+        FakeDownloader.download(v2File, repo, V2)
         val output1 = benchmark(10) {
             measureTimeMillis {
                 with(v1File.toJarScope<IndexV1>()) { json() }
@@ -82,15 +89,13 @@ class V1SyncableTest {
 
     @Test
     fun v1tov2() = runTest(dispatcher) {
-        testIndexConversion("index-v1.jar", "index-v2-updated.json")
+        testIndexConversion("izzy_index_v1.jar", "izzy_index_v2_updated.json")
     }
 
     @Test
     fun targetPropertyV1Test() = runTest(dispatcher) {
-        val v1IzzyFile =
-            FakeDownloader.downloadIndex(context, repo, "izzy-v1", "index-v1.jar")
-        val v1FdroidFile =
-            FakeDownloader.downloadIndex(context, repo, "fdroid-v1", "fdroid-index-v1.jar")
+        val v1IzzyFile = assetFile("izzy_index_v1.jar")
+        val v1FdroidFile = assetFile("fdroid_index_v1.jar")
 
         val t = with(v1IzzyFile.toJarScope<IndexV1>()) { json() }
         val set = hashSetOf<String>()
@@ -106,10 +111,8 @@ class V1SyncableTest {
 
     @Test
     fun targetPropertyTest() = runTest(dispatcher) {
-        val v2IzzyFile =
-            FakeDownloader.downloadIndex(context, repo, "izzy-v2", "index-v2-updated.json")
-        val v2FdroidFile =
-            FakeDownloader.downloadIndex(context, repo, "fdroid-v2", "fdroid-index-v2.json")
+        val v2IzzyFile = assetFile("izzy_index_v2_updated.json")
+        val v2FdroidFile = assetFile("fdroid_index_v2.json")
         val v2Izzy = JsonParser.decodeFromString<IndexV2>(v2IzzyFile.readBytes().decodeToString())
         val v2Fdroid =
             JsonParser.decodeFromString<IndexV2>(v2FdroidFile.readBytes().decodeToString())
@@ -142,8 +145,8 @@ class V1SyncableTest {
         v2: String,
         targeted: String? = null,
     ) {
-        val fileV1 = FakeDownloader.downloadIndex(context, repo, "data-v1", v1)
-        val fileV2 = FakeDownloader.downloadIndex(context, repo, "data-v2", v2)
+        val fileV1 = assetFile(v1)
+        val fileV2 = assetFile(v2)
         val foundIndexV1 = with(fileV1.toJarScope<IndexV1>()) { json() }
         val expectedIndex =
             JsonParser.decodeFromString<IndexV2>(fileV2.readBytes().decodeToString())

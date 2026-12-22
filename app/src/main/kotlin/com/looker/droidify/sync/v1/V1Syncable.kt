@@ -6,11 +6,11 @@ import com.looker.droidify.network.Downloader
 import com.looker.droidify.network.percentBy
 import com.looker.droidify.sync.SyncState
 import com.looker.droidify.sync.Syncable
-import com.looker.droidify.sync.common.INDEX_V1_NAME
-import com.looker.droidify.sync.common.downloadIndex
+import com.looker.droidify.sync.common.download
 import com.looker.droidify.sync.common.toV2
 import com.looker.droidify.sync.toJarScope
 import com.looker.droidify.sync.v1.model.IndexV1
+import com.looker.droidify.utility.common.cache.Cache
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.withContext
 
@@ -21,16 +21,12 @@ class V1Syncable(
 ) : Syncable<IndexV1> {
     override suspend fun sync(repo: Repo, block: (SyncState) -> Unit) = withContext(dispatcher) {
         try {
-            val jar = downloader.downloadIndex(
-                context = context,
-                repo = repo,
-                url = repo.address.removeSuffix("/") + "/$INDEX_V1_NAME",
-                fileName = INDEX_V1_NAME,
-                onProgress = { bytes, total ->
-                    val percent = (bytes percentBy total)
-                    block(SyncState.IndexDownload.Progress(repo.id, percent))
-                },
-            )
+            val jar = Cache.getIndexFile(context, "repo_${repo.id}_${V1.fileName}")
+            // FIXME: Use this response
+            downloader.download(jar, repo, V1) { bytes, total ->
+                val percent = (bytes percentBy total)
+                block(SyncState.IndexDownload.Progress(repo.id, percent))
+            }
             if (jar.length() == 0L) {
                 block(
                     SyncState.IndexDownload.Failure(
