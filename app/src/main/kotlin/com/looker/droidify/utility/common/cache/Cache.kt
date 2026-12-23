@@ -11,7 +11,6 @@ import android.os.ParcelFileDescriptor
 import android.provider.OpenableColumns
 import android.system.Os
 import com.looker.droidify.BuildConfig
-import com.looker.droidify.utility.common.sdkAbove
 import java.io.File
 import java.util.*
 import kotlin.math.min
@@ -83,7 +82,6 @@ object Cache {
     }
 
     private val DirectoryExpiration = mapOf(
-        IMAGES_DIR to 7.days,
         PARTIAL_DIR to 1.days,
         RELEASE_DIR to 1.days,
         TEMP_DIR to 1.hours,
@@ -93,16 +91,10 @@ object Cache {
         context: Context,
         dirHours: Map<String, Duration> = DirectoryExpiration,
     ) = withContext(Dispatchers.IO) {
-        context.cacheDir
-            .listFiles { it.name !in dirHours.keys }
-            ?.forEach(File::deleteRecursively)
-
-        dirHours.forEach { (name, duration) ->
+        for ((name, duration) in dirHours) {
             val dir = File(context.cacheDir, name)
-            if (dir.exists()) {
-                require(dir.isDirectory) { "Not a directory: ${dir.path}" }
-                dir.deleteOlderThan(duration)
-            }
+            if (!dir.exists() || !dir.isDirectory) continue
+            dir.deleteOlderThan(duration)
         }
     }
 
