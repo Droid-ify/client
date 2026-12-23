@@ -65,7 +65,7 @@ object Cache {
 
     fun getReleaseFile(context: Context, cacheFileName: String): File {
         return File(ensureCacheDir(context, RELEASE_DIR), cacheFileName).apply {
-            sdkAbove(Build.VERSION_CODES.N) {
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.N) {
                 // Make readable for package installer
                 val cacheDir = context.cacheDir.parentFile!!.parentFile!!
                 generateSequence(this) { it.parentFile!! }.takeWhile { it != cacheDir }.forEach {
