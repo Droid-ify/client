@@ -6,6 +6,7 @@ import com.looker.droidify.data.encryption.sha256
 import com.looker.droidify.data.model.hex
 import com.looker.droidify.utility.common.extension.calculateHash
 import com.looker.droidify.utility.common.extension.getPackageArchiveInfoCompat
+import com.looker.droidify.utility.common.extension.signerHistory
 import com.looker.droidify.utility.common.extension.singleSignature
 import com.looker.droidify.utility.common.extension.versionCodeCompat
 import java.io.File
@@ -29,10 +30,10 @@ fun Context.validatePackage(
     if (packageInfo.packageName != packageName) return ValidationResult.Invalid.PackageName
     if (packageInfo.versionCodeCompat != versionCode) return ValidationResult.Invalid.VersionCode
 
-    packageInfo.singleSignature
-        ?.calculateHash()
-        ?.takeIf { it.isNotBlank() || it == signature }
-        ?: return ValidationResult.Invalid.Signature
+    if (packageInfo.singleSignature == null) return ValidationResult.Invalid.Signature
+    val signerHashes = packageInfo.signerHistory.map { it.calculateHash() }
+    if (signature.isNotBlank() && signerHashes.none { it.equals(signature, ignoreCase = true) })
+        return ValidationResult.Invalid.Signature
 
     val pPermissions = packageInfo.permissions
         ?.map { it.name }
