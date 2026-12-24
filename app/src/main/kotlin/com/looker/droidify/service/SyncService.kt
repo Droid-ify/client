@@ -514,7 +514,10 @@ class SyncService : ConnectionService<SyncService.Binder>() {
         }
         val task = tasks.removeAt(0)
         val repository = Database.RepositoryAdapter.get(task.repositoryId)
-        if (repository == null || !repository.enabled) handleNextTask(isIndexModified, settings)
+        if (repository == null || !repository.enabled) {
+            handleNextTask(isIndexModified, settings)
+            return
+        }
         val lastStarted = started
         val newStarted = if (task.manual || lastStarted == Started.MANUAL) {
             Started.MANUAL
@@ -526,7 +529,7 @@ class SyncService : ConnectionService<SyncService.Binder>() {
             startServiceCompat()
             handleSetStarted()
         }
-        val initialState = State.Connecting(repository!!.name)
+        val initialState = State.Connecting(repository.name)
         publishForegroundState(true, initialState)
         lifecycleScope.launch {
             val downloadJob = downloadFile(
