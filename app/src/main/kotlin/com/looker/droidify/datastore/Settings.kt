@@ -7,6 +7,12 @@ import com.looker.droidify.datastore.model.LegacyInstallerComponent
 import com.looker.droidify.datastore.model.ProxyPreference
 import com.looker.droidify.datastore.model.SortOrder
 import com.looker.droidify.datastore.model.Theme
+import java.io.IOException
+import java.io.InputStream
+import java.io.OutputStream
+import kotlin.time.Duration
+import kotlin.time.Duration.Companion.hours
+import kotlin.time.Instant
 import kotlinx.serialization.Contextual
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
@@ -14,16 +20,8 @@ import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.decodeFromStream
 import kotlinx.serialization.json.encodeToStream
-import java.io.IOException
-import java.io.InputStream
-import java.io.OutputStream
-import kotlin.time.Duration
-import kotlin.time.Duration.Companion.hours
-import kotlin.time.ExperimentalTime
-import kotlin.time.Instant
 
 @Serializable
-@OptIn(ExperimentalTime::class)
 data class Settings(
     val language: String = "system",
     val incompatibleVersions: Boolean = false,
@@ -47,7 +45,6 @@ data class Settings(
     val favouriteApps: Set<String> = emptySet(),
     val homeScreenSwiping: Boolean = true,
     val enabledRepoIds: Set<Int> = emptySet(),
-    val deleteApkOnInstall: Boolean = false,
     val dlStatsEnabled: Boolean = true,
     val rbLogsEnabled: Boolean = true,
 )
@@ -55,9 +52,11 @@ data class Settings(
 @OptIn(ExperimentalSerializationApi::class)
 object SettingsSerializer : Serializer<Settings> {
 
-    private val json = Json { encodeDefaults = true }
+    private val json = Json {
+        encodeDefaults = true
+        ignoreUnknownKeys = true
+    }
 
-    @OptIn(ExperimentalTime::class)
     override val defaultValue: Settings = Settings()
 
     override suspend fun readFrom(input: InputStream): Settings {

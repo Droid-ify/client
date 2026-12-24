@@ -102,10 +102,10 @@
     <string name="shizuku_not_alive">சிசுகு ஓடவில்லை</string>
     <string name="shizuku_not_installed">சிசுகு நிறுவப்படவில்லை</string>
     <string name="installed">நிறுவப்பட்டது</string>
+    <string name="installed_FORMAT">%s நிறுவப்பட்டது</string>
     <string name="installing">நிறுவுகிறது</string>
-    <string name="installation_failed">நிறுவல் தோல்வியடைந்தது</string>
+    <string name="installing_FORMAT">%s நிறுவுகிறது…</string>
     <string name="installation_failed_DESC">%s ஐ நிறுவுவதில் தோல்வி</string>
-    <string name="uninstalled_application">நிறுவல் நீக்கப்பட்டது</string>
     <string name="uninstalled_application_DESC">%s நிறுவல் நீக்கப்பட்டுள்ளன</string>
     <string name="integrity_check_error_DESC">ஒருமைப்பாட்டை சரிபார்க்க முடியவில்லை.</string>
     <string name="invalid_address">தவறான முகவரி</string>

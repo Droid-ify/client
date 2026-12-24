@@ -37,6 +37,7 @@
     <string name="incompatible_features_DESC">Fehlende Funktionen</string>
     <string name="incompatible_platforms_DESC_FORMAT">Deine %1$s-Plattform wird nicht unterstützt. Unterstützte Plattformen: %2$s</string>
     <string name="installed">Installiert</string>
+    <string name="installed_FORMAT">%s installiert</string>
     <string name="incompatible_versions_summary">Mit dem Gerät inkompatible App-Versionen anzeigen</string>
     <string name="install_types">Installationsarten</string>
     <string name="install">Installieren</string>
@@ -187,6 +188,7 @@
     <string name="enable_repo">Paketquelle aktivieren</string>
     <string name="force_clean_up_DESC">Entfernt doppelte Dateien</string>
     <string name="installing">Wird installiert</string>
+    <string name="installing_FORMAT">%s wird installiert …</string>
     <string name="waiting_to_start_installation">Installation in Warteschlange …</string>
     <string name="auto_update">Apps automatisch aktualisieren</string>
     <string name="auto_update_apps">Updates automatisch installieren</string>
@@ -214,10 +216,8 @@
     <string name="has_tethered_network">Von einem bestimmten Netzwerkdienst abhängig</string>
     <string name="ignore_signature">Signaturprüfung ignorieren</string>
     <string name="ignore_signature_summary">Signaturprüfung bei einer App-Installation ignorieren</string>
-    <string name="installation_failed">Installation fehlgeschlagen</string>
     <string name="uninstalled_application_DESC">%s wurde deinstalliert</string>
     <string name="installation_failed_DESC">%s konnte nicht installiert werden</string>
-    <string name="uninstalled_application">Deinstalliert</string>
     <string name="require_background_access">Akkuoptimierungen deaktivieren</string>
     <string name="require_background_access_DESC">Deaktivierung von Akkuoptimierungen ist erforderlich, um die Hintergrundsynchronisation ordnungsgemäß auszuführen</string>
     <string name="insufficient_storage">Nicht genügend Speicherplatz</string>
@@ -255,8 +255,6 @@
     <string name="requires_authentication">Authentifizierung erforderlich?</string>
     <string name="copy_error_details">Fehlerdetails kopieren</string>
     <string name="force_sync_repositories">Paketquellen synchronisieren erzwingen</string>
-    <string name="delete_apk_on_install_summary">APK-Dateien nach erfolgreicher Installation automatisch löschen</string>
-    <string name="delete_apk_on_install">APK bei der Installation löschen</string>
     <string name="custom_buttons_description">Quicklinks zu externen Diensten in App-Details hinzufügen</string>
     <string name="custom_buttons_section">Appdetaillinks</string>
     <string name="custom_button_add">Schaltfläche hinzufügen</string>

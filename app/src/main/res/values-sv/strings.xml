@@ -179,6 +179,7 @@
     <string name="material_you_desc">Använd Material You-färgtemat</string>
     <string name="network_error_DESC">Nätverksfel</string>
     <string name="installed">Installerad</string>
+    <string name="installed_FORMAT">Installerade %s</string>
     <string name="system">System</string>
     <string name="unknown">Okänd</string>
     <string name="favourites">Favoriter</string>
@@ -187,6 +188,7 @@
     <string name="force_clean_up">Tvinga städning</string>
     <string name="enable_repo">Aktivera arkiv</string>
     <string name="installing">Installerar</string>
+    <string name="installing_FORMAT">Installerar %s…</string>
     <string name="waiting_to_start_installation">Väntar på att starta installationen…</string>
     <string name="auto_update">Uppdatera appar automatiskt</string>
     <string name="auto_update_apps">Installera uppdateringar automatiskt</string>
@@ -214,9 +216,7 @@
     <string name="has_tethered_network">Är beroende av en viss nätverkstjänst</string>
     <string name="require_background_access">Avaktivera batterioptimiseringar</string>
     <string name="require_background_access_DESC">Avaktivering av batterioptimiseringar krävs för att köra bakgrundssynkronisering</string>
-    <string name="installation_failed">Installationen misslyckades</string>
     <string name="installation_failed_DESC">Misslyckades att installera %s</string>
-    <string name="uninstalled_application">Avinstallerad</string>
     <string name="uninstalled_application_DESC">%s har blivit avinstallerad</string>
     <string name="ignore_signature">Ignorera signaturverifiering</string>
     <string name="ignore_signature_summary">Ignorera signaturverifiering när du installerar appar</string>
@@ -238,8 +238,6 @@
     <string name="label_sdk_version">Mål: Android %1$s | Minimum: Android %2$s</string>
     <string name="always_choose">Välj alltid</string>
     <string name="select_installer">Välj installerare</string>
-    <string name="delete_apk_on_install">Radera APK-filen efter installation</string>
-    <string name="delete_apk_on_install_summary">Ta bort APK-filer automatiskt vid lyckade installationer</string>
     <string name="requires_authentication">Krävs autentisering?</string>
     <string name="action_sync_repo">Synkronisera</string>
     <string name="action_enable_repo">Aktivera</string>

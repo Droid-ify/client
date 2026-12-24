@@ -100,6 +100,7 @@
     <string name="install">Instaliraj</string>
     <string name="install_types">Instalacija</string>
     <string name="installed">Instalirano</string>
+    <string name="installed_FORMAT">Instalirano %s</string>
     <string name="invalid_address">Neispravna web adresa</string>
     <string name="invalid_signature_error_DESC">Neispravan potpis</string>
     <string name="invalid_username_format">Neispravan oblik korisničkog imena</string>
@@ -183,6 +184,7 @@
     <string name="never">Nikad</string>
     <string name="io_error_DESC">Nije moguće izvršiti određene radnje</string>
     <string name="installing">Instaliranje</string>
+    <string name="installing_FORMAT">Instaliranje %s…</string>
     <string name="material_you">Material You</string>
     <string name="material_you_desc">Koristi Material You boje</string>
     <string name="favourites">Favoriti</string>
@@ -217,8 +219,6 @@
     <string name="cannot_open_link">Nije moguće otvoriti poveznicu</string>
     <string name="require_background_access_DESC">Za ispravan rad sinkronizacije u pozadini potrebno je onemogućiti optimizaciju baterije</string>
     <string name="require_background_access">Onemogući optimizacije baterije</string>
-    <string name="installation_failed">Instalacija neuspjela</string>
-    <string name="uninstalled_application">Deinstalirano</string>
     <string name="uninstalled_application_DESC">%s je deinstaliran</string>
     <string name="ignore_signature">Ignoriraj provjeru potpisa</string>
     <string name="ignore_signature_summary">Zanemari provjeru potpisa prilikom instaliranja aplikacije</string>
@@ -256,8 +256,6 @@
     <string name="title_activity_main_compose">Glavna aktivnost sastavljanja</string>
     <string name="rb_badge">Značka za reproducibilnu izgradnju</string>
     <string name="rb_info">Ako je izgradnja reproducibilna, to znači da je zadani apk izgrađen iz navedenog izvora</string>
-    <string name="delete_apk_on_install">Izbriši APK nakon instaliranja</string>
-    <string name="delete_apk_on_install_summary">Automatski izbriši APK datoteke nakon uspješnog instaliranja</string>
     <string name="requires_authentication">Zahtijeva autentifikaciju?</string>
     <string name="force_sync_repositories">Prisili sinkronizaciju repozitorija</string>
     <string name="copy_error_details">Kopiraj detalje greške</string>

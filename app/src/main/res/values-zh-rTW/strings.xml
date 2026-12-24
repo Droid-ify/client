@@ -14,6 +14,7 @@
     <string name="session_installer">Session 安裝程式</string>
     <string name="root_installer">Root 安裝程式</string>
     <string name="installed">已安裝</string>
+    <string name="installed_FORMAT">已安裝 %s</string>
     <string name="integrity_check_error_DESC">無法檢查完整性</string>
     <string name="invalid_address">位址無效</string>
     <string name="invalid_fingerprint_format">指紋格式無效</string>
@@ -186,6 +187,7 @@
     <string name="auto_update">自動更新程式</string>
     <string name="auto_update_apps">自動安裝更新</string>
     <string name="installing">安裝</string>
+    <string name="installing_FORMAT">正在安裝 %s……</string>
     <string name="waiting_to_start_installation">安裝已排入佇列…</string>
     <string name="has_non_free_components">具有非自由元件</string>
     <string name="connection_error_DESC">無法連線至伺服器</string>
@@ -211,9 +213,7 @@
     <string name="has_tethered_network">依賴特定網路服務實例</string>
     <string name="require_background_access_DESC">需要停用電池最佳化才能正確執行背景同步</string>
     <string name="require_background_access">停用電池最佳化</string>
-    <string name="installation_failed">安裝失敗</string>
     <string name="installation_failed_DESC">安裝 %s 失敗</string>
-    <string name="uninstalled_application">已解除安裝</string>
     <string name="uninstalled_application_DESC">%s 已被解除安裝</string>
     <string name="ignore_signature">忽略簽名驗證</string>
     <string name="ignore_signature_summary">安裝應用程式時忽略簽名驗證</string>
@@ -253,8 +253,6 @@
     <string name="requires_authentication">需要身份驗證？</string>
     <string name="force_sync_repositories">強制同步軟體庫</string>
     <string name="copy_error_details">複製錯誤詳細資訊</string>
-    <string name="delete_apk_on_install">安裝後刪除 APK</string>
-    <string name="delete_apk_on_install_summary">成功安裝後自動刪除 APK 檔案</string>
     <string name="copied_to_clipboard">已複製</string>
     <string name="custom_buttons">自訂按鈕</string>
     <string name="custom_buttons_description">在應用程式詳細資訊加入外部服務的快速連結</string>

@@ -127,11 +127,4 @@ class PreferenceSettingsRepositoryTest {
         val settings = repository.getInitial()
         assertFalse(settings.homeScreenSwiping)
     }
-
-    @Test
-    fun `setDeleteApkOnInstall updates setting`() = runTest {
-        repository.setDeleteApkOnInstall(true)
-        val settings = repository.getInitial()
-        assertTrue(settings.deleteApkOnInstall)
-    }
 }

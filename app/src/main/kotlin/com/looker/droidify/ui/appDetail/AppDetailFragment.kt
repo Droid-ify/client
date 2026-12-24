@@ -57,6 +57,7 @@ import com.looker.droidify.utility.extension.startUpdate
 import com.looker.droidify.utility.getParcelableCompat
 import com.stfalcon.imageviewer.StfalconImageViewer
 import dagger.hilt.android.AndroidEntryPoint
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
@@ -110,6 +111,8 @@ class AppDetailFragment() : ScreenFragment(), AppDetailAdapter.Callbacks {
     private var recyclerView: RecyclerView? = null
     private var detailAdapter: AppDetailAdapter? = null
     private var imageViewer: StfalconImageViewer.Builder<Product.Screenshot>? = null
+
+    private var installJob: Job? = null
 
     private val downloadConnection = Connection(
         serviceClass = DownloadService::class.java,
@@ -398,9 +401,11 @@ class AppDetailFragment() : ScreenFragment(), AppDetailAdapter.Callbacks {
         }
         if (state.currentItem is DownloadService.State.Success && isResumed) {
             viewModel.installPackage(
-                state.currentItem.packageName,
-                state.currentItem.release.cacheFileName,
+                packageName = state.currentItem.packageName,
+                appName = state.currentItem.appName,
+                fileName = state.currentItem.release.cacheFileName,
             )
+            downloadConnection.binder?.consumeSuccess(state.currentItem.packageName)
         }
     }
 
@@ -413,21 +418,24 @@ class AppDetailFragment() : ScreenFragment(), AppDetailAdapter.Callbacks {
                     MessageDialog(Message.InsufficientStorage).show(childFragmentManager)
                     return
                 }
-                val shizukuState = viewModel.shizukuState(requireContext())
-                if (shizukuState != null && shizukuState.check) {
-                    shizukuDialog(
-                        context = requireContext(),
-                        shizukuState = shizukuState,
-                        openShizuku = { launchShizuku(requireContext()) },
-                        switchInstaller = { viewModel.setDefaultInstaller() },
-                    ).show()
-                    return
+                installJob?.cancel()
+                installJob = viewLifecycleOwner.lifecycleScope.launch {
+                    val shizukuState = viewModel.shizukuState(requireContext())
+                    if (shizukuState != null && shizukuState.check) {
+                        shizukuDialog(
+                            context = requireContext(),
+                            shizukuState = shizukuState,
+                            openShizuku = { launchShizuku(requireContext()) },
+                            switchInstaller = { viewModel.setDefaultInstaller() },
+                        ).show()
+                    } else {
+                        downloadConnection.startUpdate(
+                            packageName = viewModel.packageName,
+                            installedItem = installed?.installedItem,
+                            products = products,
+                        )
+                    }
                 }
-                downloadConnection.startUpdate(
-                    packageName = viewModel.packageName,
-                    installedItem = installed?.installedItem,
-                    products = products,
-                )
             }
 
             AppDetailAdapter.Action.LAUNCH -> {

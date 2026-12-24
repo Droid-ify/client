@@ -97,6 +97,7 @@
     <string name="root_installer">Instalator prin root</string>
     <string name="shizuku_installer">Instalator Shizuku/Sui</string>
     <string name="installed">Instalat</string>
+    <string name="installed_FORMAT">S-a instalat %s</string>
     <string name="invalid_address">Adresă nevalidă</string>
     <string name="invalid_fingerprint_format">Format de amprentă nevalid</string>
     <string name="invalid_metadata_error_DESC">Metadate nevalide</string>
@@ -193,6 +194,7 @@
     <string name="waiting_to_start_installation">Instalare în așteptare…</string>
     <string name="auto_update_apps">Instalează actualizările automat</string>
     <string name="installing">Se instalează</string>
+    <string name="installing_FORMAT">Se instalează %s…</string>
     <string name="ignore_signature">Ignoră verificarea semnăturii</string>
     <string name="export_settings_title">Exportă favoritele și setările</string>
     <string name="insufficient_storage_DESC">Nu există suficient spațiu suficient pentru a instala această aplicație</string>
@@ -213,7 +215,6 @@
     <string name="home_screen_swiping_DESC">Glisează la dreapta sau la stânga pentru a schimba pagina</string>
     <string name="shizuku_not_alive">Shizuku/Sui nu rulează</string>
     <string name="shizuku_not_installed">Shizuku/Sui nu este instalat</string>
-    <string name="installation_failed">Instalarea a eșuat</string>
     <string name="open_shizuku">Deschide Shizuku</string>
     <string name="proxy_port_error_not_int">Portul proxy poate fi doar număr întreg</string>
     <string name="repository_not_found">Depozitul nu a fost găsit</string>
@@ -230,7 +231,6 @@
     <string name="label_sdk_version">Țintește: Android %1$s | Minim: Android %2$s</string>
     <string name="home_screen_swiping">Glisare pagini</string>
     <string name="uninstalled_application_DESC">%s a fost dezinstalat</string>
-    <string name="uninstalled_application">Dezinstalat</string>
     <string name="import_export">Backup și restaurare</string>
     <string name="error_shizuku_not_installed">Shizuku/Sui nu este instalat</string>
     <string name="error_shizuku_not_installed_DESC">Shizuku/Sui nu este instalat</string>
@@ -256,8 +256,6 @@
     <string name="monthly">Lunare</string>
     <string name="downloading_rb_logs">Descărcați jurnalele pentru reproductibilitate</string>
     <string name="downloading_download_stats">Descărcați statisticile pentru descărcări</string>
-    <string name="delete_apk_on_install">Șterge APK-urile la instalare</string>
-    <string name="delete_apk_on_install_summary">Șterge automat fișierele APK după instalări reușite</string>
     <string name="proxy_restart_required">Repornire necesară pentru ca modificările să aibă efect.</string>
     <string name="requires_authentication">Necesită autentificare?</string>
     <string name="force_sync_repositories">Sincronizează forțat depozitele</string>

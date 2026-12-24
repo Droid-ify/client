@@ -93,7 +93,6 @@
     <string name="ignore_this_update">Eira seda versiooni</string>
     <string name="http_error_DESC">Vigane serveri vastus: %s</string>
     <string name="incompatible_signature_DESC">See versioon on allkirjastatud erineva sertifikaadiga kui seadmesse paigaldatu</string>
-    <string name="uninstalled_application">Eemaldatud</string>
     <string name="integrity_check_error_DESC">Terviklikkust ei saanud kontrollida</string>
     <string name="invalid_address">Vigane aadress</string>
     <string name="invalid_metadata_error_DESC">Vigased metaandmed</string>
@@ -208,8 +207,9 @@
     <string name="shizuku_not_alive">Shizuku/Sui ei tööta</string>
     <string name="shizuku_not_installed">Shizuku/Sui pole paigaldatud</string>
     <string name="installed">Paigaldatud</string>
+    <string name="installed_FORMAT">%s paigaldatud</string>
     <string name="installing">Paigaldamine</string>
-    <string name="installation_failed">Paigaldamine nurjus</string>
+    <string name="installing_FORMAT">%s paigaldamine…</string>
     <string name="ignore_signature_summary">Eira rakenduse paigaldamisel allkirja kontrolli</string>
     <string name="update">Uuendus</string>
     <string name="upstream_source_code_is_not_free">Algne lähtekood ei ole vaba</string>
@@ -238,8 +238,6 @@
     <string name="legacyInstallerComponent">Pärand paigaldajakomponent</string>
     <string name="shizuku_legacy_installer">Shizuku/Sui pärandpaigaldaja</string>
     <string name="label_sdk_version">Mõeldud: Android %1$s | Miinimum: Android %2$s</string>
-    <string name="delete_apk_on_install">Kustuta APK installimisel</string>
-    <string name="delete_apk_on_install_summary">Kustuta APK failid pärast edukat paigaldamist</string>
     <string name="requires_authentication">Nõuab autentimist?</string>
     <string name="repository_not_synced_or_enabled">Hoidla pole lubatud või sünkitud</string>
     <string name="action_sync_repo">Sünkrooni</string>

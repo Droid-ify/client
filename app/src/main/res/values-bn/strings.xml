@@ -67,6 +67,7 @@
     <string name="installer">ইনস্টলার</string>
     <string name="shizuku_installer">Shizuku ইনস্টলার</string>
     <string name="installed">ইনস্টল করা হয়েছে</string>
+    <string name="installed_FORMAT">%s ইনস্টল করা হয়েছে</string>
     <string name="integrity_check_error_DESC">সততা পরীক্ষা করা যায়নি.</string>
     <string name="invalid_address">ভুল ঠিকানা</string>
     <string name="invalid_fingerprint_format">অবৈধ আঙ্গুলের ছাপ বিন্যাস</string>
@@ -107,6 +108,7 @@
     <string name="number_of_applications">আবেদনের সংখ্যা</string>
     <string name="auto_update">স্বয়ংক্রিয়ভাবে অ্যাপ্লিকেশন হালনাগাদ</string>
     <string name="installing">ইনস্টল করা হচ্ছে</string>
+    <string name="installing_FORMAT">%s ইনস্টল করা হচ্ছে…</string>
     <string name="network_error_DESC">নেটওয়ার্ক ত্রুটি</string>
     <string name="never">কখনই না</string>
     <string name="no_applications_available">কোন উপলব্ধ অ্যাপ্লিকেশন</string>
@@ -193,7 +195,6 @@
     <string name="cannot_open_link">লিংকটি ওপেন করা সম্ভব হয়নি</string>
     <string name="import_export">ইম্পোর্ট/এক্সপোর্ট</string>
     <string name="import_settings_title">সেটিংস ইম্পোর্ট করুন</string>
-    <string name="uninstalled_application">অপসারিত</string>
     <string name="special_credits">বিশেষ কৃতজ্ঞতাস্বীকার</string>
     <string name="error_shizuku_not_granted_DESC">শিজুকু সেবার অনুমতি দেওয়া হয়নি। শিজুকু অ্যাপটি দেখো</string>
     <string name="ignore_signature_summary">*সতর্কতা* এপিকে ইন্সটলে সময় স্বাক্ষর যাচাইকরণ এড়াও, এলএসপোজড ব্যবহারকারী বা অগ্রগামী ব্যবহারকারীর জন্য</string>
@@ -207,7 +208,6 @@
     <string name="home_screen_swiping_DESC">ব্যবহারকারীকে মূলপাতাসমূহের মধ্যে টান দেওয়া অনুমোদন করো</string>
     <string name="connection_error_DESC">সার্ভারে যুক্ত হতে ব্যর্থ</string>
     <string name="shizuku_not_installed">শিজুকু ইন্সটল করা নেই</string>
-    <string name="installation_failed">ইন্সটল ব্যর্থ</string>
     <string name="installation_failed_DESC">%s ইন্সটল করতে ব্যর্থ</string>
     <string name="ignore_signature">স্বাক্ষর উপেক্ষা করো</string>
     <string name="error_shizuku_service_unavailable">শিজুকু চলছে না</string>

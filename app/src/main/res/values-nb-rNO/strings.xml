@@ -109,6 +109,7 @@
     <string name="edit_repository">Rediger pakkebrønn</string>
     <string name="incompatible_versions_summary">Vis programversjoner som ikke er kompatible med enheten</string>
     <string name="installed">Installert</string>
+    <string name="installed_FORMAT">Installerte %s</string>
     <string name="invalid_metadata_error_DESC">Ugyldig metadata.</string>
     <plurals name="new_updates_DESC_FORMAT">
         <item quantity="one">%d program har en ny versjon.</item>
@@ -190,6 +191,7 @@
     <string name="auto_update">Installer nye versjoner av programmer automatisk</string>
     <string name="waiting_to_start_installation">Venter på å starte installasjon …</string>
     <string name="installing">Installerer</string>
+    <string name="installing_FORMAT">Installerer %s …</string>
     <string name="has_non_free_components">Har ufrie komponenter</string>
     <string name="home_screen_swiping">Hjemmeskjermsdragning</string>
     <string name="contains_nsfw">Inneholder sensurerbart innhold</string>

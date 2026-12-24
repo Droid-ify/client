@@ -64,6 +64,7 @@
     <string name="install">Instalar</string>
     <string name="install_types">Instalação</string>
     <string name="installed">Instalada</string>
+    <string name="installed_FORMAT">%s instalada</string>
     <string name="incompatible_signature_DESC">Esta versão está assinada com uma assinatura diferente daquela que está instalada no seu dispositivo</string>
     <string name="incompatible_versions_summary">Mostrar versões incompatíveis com o dispositivo</string>
     <string name="license">Licença</string>
@@ -191,6 +192,7 @@
     <string name="enable_repo">Ativar repositório</string>
     <string name="waiting_to_start_installation">Instalação colocada na fila…</string>
     <string name="installing">A instalar</string>
+    <string name="installing_FORMAT">A instalar %s…</string>
     <string name="auto_update">Atualizar aplicações automaticamente</string>
     <string name="auto_update_apps">Instalar atualizações automaticamente</string>
     <string name="has_non_free_components">Tem componentes não livres</string>
@@ -217,9 +219,7 @@
     <string name="has_tethered_network">Depende de uma determinada instância de um serviço de rede</string>
     <string name="require_background_access">Desativar otimizações de bateria</string>
     <string name="require_background_access_DESC">Deve desativar as otimizações de bateria para que a sincronização em segundo plano funcione corretamente</string>
-    <string name="uninstalled_application">Desinstalada</string>
     <string name="uninstalled_application_DESC">%s foi desinstalada</string>
-    <string name="installation_failed">Falha na instalação</string>
     <string name="installation_failed_DESC">Não foi possível instalar %s</string>
     <string name="ignore_signature">Ignorar verificação de assinatura</string>
     <string name="ignore_signature_summary">Ignorar verificação de assinatura ao instalar aplicações</string>
@@ -253,8 +253,6 @@
     <string name="by_client">Do cliente</string>
     <string name="monthly">Mensalmente</string>
     <string name="downloading_download_stats">A descarregar estatísticas</string>
-    <string name="delete_apk_on_install">Eliminar APK após a instalação</string>
-    <string name="delete_apk_on_install_summary">Eliminar ficheiro APK após a instalação com sucesso</string>
     <string name="requires_authentication">Requer autenticação?</string>
     <string name="force_sync_repositories">Forçar sincronização dos repositórios</string>
     <string name="copy_error_details">Copiar detalhes do erro</string>

@@ -8,6 +8,7 @@
     <string name="bug_tracker">Sledování chyb</string>
     <string name="cancel">Zrušit</string>
     <string name="installed">Instalováno</string>
+    <string name="installed_FORMAT">Nainstalováno %s</string>
     <string name="incompatible_older_DESC">Tato verze je starší než ta nainstalovaná na vašem zařízení</string>
     <string name="incompatible_versions_summary">Zobrait verze aplikace nekompatibilní s vaším zařízením</string>
     <string name="invalid_signature_error_DESC">Neplatný podpis</string>
@@ -194,6 +195,7 @@
     <string name="enable_repo">Povolit repozitář</string>
     <string name="waiting_to_start_installation">Instalace ve frontě…</string>
     <string name="installing">Instalace</string>
+    <string name="installing_FORMAT">Instaluji %s…</string>
     <string name="auto_update">Automaticky aktualizovat aplikace</string>
     <string name="auto_update_apps">Automaticky instalovat aktualizace</string>
     <string name="has_non_free_components">Obsahuje nesvobodné součásti</string>
@@ -223,9 +225,7 @@
     <string name="ignore_signature">Ignorovat ověření podpisu</string>
     <string name="ignore_signature_summary">Ignorovat ověření podpisu při instalaci aplikace</string>
     <string name="uninstalled_application_DESC">Aplikace %s byla odinstalována</string>
-    <string name="installation_failed">Instalace selhala</string>
     <string name="installation_failed_DESC">Nepodařilo se nainstalovat aplikaci %s</string>
-    <string name="uninstalled_application">Odinstalováno</string>
     <string name="insufficient_storage">Nedostatek místa</string>
     <string name="insufficient_storage_DESC">Nemáte dostatek místa k instalaci této aplikace</string>
     <string name="error_shizuku_service_unavailable">Služba Shizuku/Sui není spuštěna</string>
@@ -259,8 +259,6 @@
     <string name="monthly">Měsíčně</string>
     <string name="downloading_rb_logs">Stahování protokolů o reprodukovatelnosti</string>
     <string name="downloading_download_stats">Stahování statistik o stahování</string>
-    <string name="delete_apk_on_install">Smazat APK po instalaci</string>
-    <string name="delete_apk_on_install_summary">Automaticky smazat soubory APK po úspěšné instalaci</string>
     <string name="requires_authentication">Vyžaduje autentifikaci?</string>
     <string name="force_sync_repositories">Vynutit synchronizaci repozitářů</string>
     <string name="copy_error_details">Kopírovat informace o chybě</string>

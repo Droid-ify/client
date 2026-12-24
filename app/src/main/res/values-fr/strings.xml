@@ -123,6 +123,7 @@
     <string name="incompatible_with_FORMAT">Incompatible avec %s</string>
     <string name="install_types">Installation</string>
     <string name="installed">Installé</string>
+    <string name="installed_FORMAT">%s installé</string>
     <string name="invalid_metadata_error_DESC">Métadonnées invalides</string>
     <string name="invalid_permissions_error_DESC">Permissions invalides</string>
     <string name="invalid_signature_error_DESC">Signature invalide</string>
@@ -190,6 +191,7 @@
     <string name="force_clean_up_DESC">Nettoyer les fichiers redondants</string>
     <string name="enable_repo">Activer dépôt</string>
     <string name="installing">En cours d\'installation</string>
+    <string name="installing_FORMAT">Installation de %s…</string>
     <string name="waiting_to_start_installation">Installation en attente…</string>
     <string name="auto_update">Mise à jour automatique des applis</string>
     <string name="auto_update_apps">Installer les mises à jour automatiquement</string>
@@ -217,9 +219,7 @@
     <string name="has_tethered_network">Lié à une certaine instance de service de réseau</string>
     <string name="require_background_access">Désactiver l\'optimisation de batterie</string>
     <string name="require_background_access_DESC">Désactiver l\'optimisation de la batterie est nécessaire pour exécuter correctement la synchronisation en arrière-plan</string>
-    <string name="installation_failed">L\'installation a échoué</string>
     <string name="installation_failed_DESC">L\'installation de %s a échoué</string>
-    <string name="uninstalled_application">Désinstallé</string>
     <string name="uninstalled_application_DESC">%s a été désinstallé</string>
     <string name="ignore_signature">Ignorer la vérification de signature</string>
     <string name="ignore_signature_summary">Ignorer la vérification de la signature lors de l\'installation d\'une appli</string>
@@ -256,8 +256,6 @@
     <string name="downloading_rb_logs">Téléchargement des logs de reproducibilité</string>
     <string name="downloading_download_stats">Téléchargement des statistiques de téléchargements</string>
     <string name="title_activity_main_compose">MainComposeActivity</string>
-    <string name="delete_apk_on_install">Supprimer APK après installation</string>
-    <string name="delete_apk_on_install_summary">Supprimer automatiquement les fichiers APK après une installation réussie</string>
     <string name="requires_authentication">Requiert authentification ?</string>
     <string name="force_sync_repositories">Synchro forcée des répertoires</string>
     <string name="copy_error_details">Copier détails de l\'erreur</string>

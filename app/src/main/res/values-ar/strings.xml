@@ -74,6 +74,7 @@
     <string name="root_installer">مثبِّت الجذر</string>
     <string name="shizuku_installer">مثبِّت شيزوكو</string>
     <string name="installed">مثبَّت</string>
+    <string name="installed_FORMAT">ثُبِّت %s</string>
     <string name="integrity_check_error_DESC">تعذَّر التحقق من التكامل</string>
     <string name="invalid_address">عنوان خاطئ</string>
     <string name="invalid_fingerprint_format">صيغة البصمة خاطئة</string>
@@ -199,6 +200,7 @@
     <string name="force_clean_up_DESC">ينظِّف الملفَّات المتكرِّرة</string>
     <string name="enable_repo">فعِّل المستودع</string>
     <string name="installing">يثبّت</string>
+    <string name="installing_FORMAT">يثبّت %s…</string>
     <string name="waiting_to_start_installation">التثبيت قيد الانتظار…</string>
     <string name="auto_update">حدِّث التطبيقات تلقائيًّا</string>
     <string name="auto_update_apps">ثبِّت التحديثات تلقائيًّا</string>
@@ -226,9 +228,7 @@
     <string name="has_tethered_network">يعتمد على حالة معينة لخدمة الشبكة</string>
     <string name="require_background_access">تعطيل تحسينات البطارية</string>
     <string name="require_background_access_DESC">يلزم تعطيل تحسينات البطارية حتى تعمل المزامنة في الخلفية بشكل صحيح</string>
-    <string name="uninstalled_application">أُلغِيَ التثبيث</string>
     <string name="uninstalled_application_DESC">أُلغِيَ التثبيث %s</string>
-    <string name="installation_failed">فشل التثبيت</string>
     <string name="installation_failed_DESC">فشل في تثبيت %s</string>
     <string name="ignore_signature_summary">تجاهل التحقق من التوقيع عند تثبيت أحد التطبيقات</string>
     <string name="ignore_signature">تجاهل التوقيع</string>
@@ -268,8 +268,6 @@
     <string name="requires_authentication">يتطلب استيثاق؟</string>
     <string name="force_sync_repositories">اجبر مزامنة المستودعات</string>
     <string name="copy_error_details">انسخ تفاصيل الخطأ</string>
-    <string name="delete_apk_on_install">احذف APK عند التثبيت</string>
-    <string name="delete_apk_on_install_summary">احذف ملفات APK تلقائيًا بعد التثبيت الناجح</string>
     <string name="custom_buttons">أزرار مخصّصة</string>
     <string name="custom_buttons_description">أضف روابط سريعة لخدمات خارجية في تفاصيل التطبيق</string>
     <string name="custom_buttons_section">روابط تفاصيل التطبيق</string>

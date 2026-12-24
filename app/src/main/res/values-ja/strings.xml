@@ -71,6 +71,7 @@
     <string name="install_types">インストール</string>
     <string name="installer">インストーラー</string>
     <string name="installed">インストール済み</string>
+    <string name="installed_FORMAT">%s をインストールしました</string>
     <string name="integrity_check_error_DESC">整合性を確認できませんでした</string>
     <string name="invalid_address">無効なアドレス</string>
     <string name="invalid_fingerprint_format">無効なフィンガープリント形式</string>
@@ -179,6 +180,7 @@
     <string name="auto_update">アプリを自動更新</string>
     <string name="auto_update_apps">アップデートを自動的にインストール</string>
     <string name="installing">インストール中</string>
+    <string name="installing_FORMAT">%s をインストール中…</string>
     <string name="waiting_to_start_installation">インストール待機中…</string>
     <string name="favourites">お気に入り</string>
     <string name="material_you">Material You</string>
@@ -207,9 +209,7 @@
     <string name="export_settings_DESC">設定とお気に入りをファイルにエクスポート</string>
     <string name="export_repos_title">リポジトリをエクスポート</string>
     <string name="import_repos_DESC">ファイルからリポジトリをインポート</string>
-    <string name="uninstalled_application">アンインストール</string>
     <string name="uninstalled_application_DESC">%s をアンインストールしました</string>
-    <string name="installation_failed">インストールに失敗しました</string>
     <string name="installation_failed_DESC">%s のインストールに失敗しました</string>
     <string name="ignore_signature_summary">アプリのインストール時に署名検証を無視</string>
     <string name="ignore_signature">署名検証を無視</string>
@@ -224,8 +224,6 @@
     <string name="error_shizuku_not_installed">Shizuku/Sui がインストールされていません</string>
     <string name="error_shizuku_not_installed_DESC">Shizuku/Sui がインストールされていません</string>
     <string name="legacyInstallerComponent">レガシーインストーラーコンポーネント</string>
-    <string name="delete_apk_on_install">インストール後にAPKを削除</string>
-    <string name="delete_apk_on_install_summary">インストール成功後にAPKファイルを自動削除</string>
     <string name="unspecified">未指定</string>
     <string name="insufficient_storage">空き容量が不足しています</string>
     <string name="insufficient_storage_DESC">このアプリをインストールするための空き容量が不足しています</string>

@@ -61,19 +61,18 @@ class SessionInstallerReceiver : BroadcastReceiver() {
         val message = intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)
         val isUninstall = intent.getBooleanExtra(ACTION_UNINSTALL, false)
 
-        val appName = packageManager.getPackageName(packageName)
-
         if (packageName != null) {
+            val appName = intent.getStringExtra(EXTRA_APP_NAME)
+                ?: packageManager.getPackageName(packageName)?.toString()
+                ?: packageName
             when (status) {
                 PackageInstaller.STATUS_SUCCESS -> {
                     notificationManager?.removeInstallNotification(packageName)
                     val notification = context.createInstallNotification(
-                        appName = (appName ?: packageName.substringAfterLast('.')).toString(),
+                        appName = appName,
                         state = InstallState.Installed,
                         isUninstall = isUninstall,
-                    ) {
-                        setTimeoutAfter(SUCCESS_TIMEOUT)
-                    }
+                    )
                     notificationManager?.installNotification(
                         packageName = packageName,
                         notification = notification,
@@ -88,7 +87,7 @@ class SessionInstallerReceiver : BroadcastReceiver() {
                 else -> {
                     installManager.remove(packageName.toPackageName())
                     val notification = context.createInstallNotification(
-                        appName = appName.toString(),
+                        appName = appName,
                         state = InstallState.Failed,
                         isUninstall = isUninstall,
                     ) {
@@ -105,7 +104,6 @@ class SessionInstallerReceiver : BroadcastReceiver() {
 
     companion object {
         const val ACTION_UNINSTALL = "action_uninstall"
-
-        private const val SUCCESS_TIMEOUT = 5_000L
+        const val EXTRA_APP_NAME = "app_name"
     }
 }

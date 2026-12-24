@@ -66,6 +66,7 @@
     </plurals>
     <string name="could_not_sync_FORMAT">Није могуће синхронизовати %s</string>
     <string name="installing">Инсталирање</string>
+    <string name="installing_FORMAT">Инсталирање %s…</string>
     <string name="incompatible_platforms_DESC_FORMAT">Ваша архитектура %1$s није подржана. Подржане архитектуре: %2$s.</string>
     <string name="repository_unreachable">Репозиторијум је недоступан</string>
     <string name="username_missing">Недостаје корисничко име</string>
@@ -82,6 +83,7 @@
     <string name="material_you">Material You</string>
     <string name="waiting_to_start_installation">Чека се почетак инсталације…</string>
     <string name="installed">Инсталирано</string>
+    <string name="installed_FORMAT">Инсталирана је апликација %s</string>
     <string name="name">Назив</string>
     <string name="signed_using_unsafe_algorithm">Потписано коришћењем небезбедног алгоритма</string>
     <string name="connection_error_DESC">Није могуће повезати се на сервер</string>
@@ -217,9 +219,7 @@
     <string name="has_tethered_network">Зависи од одређене инстанце мрежне услуге</string>
     <string name="require_background_access_DESC">Онемогућавање оптимизације батерије је неопходно да би синхронизација у позадини правилно функционисала</string>
     <string name="require_background_access">Онемогући оптимизације батерије</string>
-    <string name="uninstalled_application">Деинсталирано</string>
     <string name="uninstalled_application_DESC">%s је деинсталиран</string>
-    <string name="installation_failed">Инсталација није успела</string>
     <string name="installation_failed_DESC">Није успела инсталација %s</string>
     <string name="ignore_signature">Занемари проверу потписа</string>
     <string name="ignore_signature_summary">Занемарите проверу потписа када инсталирате апликацију</string>

@@ -61,6 +61,7 @@
     <string name="install">安装</string>
     <string name="install_types">安装</string>
     <string name="installed">已安装</string>
+    <string name="installed_FORMAT">已安装 %s</string>
     <string name="integrity_check_error_DESC">无法检查完整性</string>
     <string name="invalid_address">地址无效</string>
     <string name="invalid_fingerprint_format">指纹格式无效</string>
@@ -179,6 +180,7 @@
     <string name="auto_update">自动更新应用</string>
     <string name="auto_update_apps">自动安装更新</string>
     <string name="installing">正在安装</string>
+    <string name="installing_FORMAT">正在安装 %s…</string>
     <string name="favourites">收藏夹</string>
     <string name="material_you_desc">使用 Material You 配色</string>
     <string name="repository_unreachable">存储库无法访问</string>
@@ -211,9 +213,7 @@
     <string name="cannot_open_link">无法打开链接</string>
     <string name="require_background_access">停用电池最佳化</string>
     <string name="require_background_access_DESC">停用电池最佳化，以正常进行后台同步</string>
-    <string name="installation_failed">安装失败</string>
     <string name="installation_failed_DESC">无法安装 %s</string>
-    <string name="uninstalled_application">已卸载</string>
     <string name="uninstalled_application_DESC">%s 已卸载</string>
     <string name="ignore_signature_summary">安装应用时忽略签名验证</string>
     <string name="ignore_signature">忽略签名验证</string>
@@ -250,8 +250,6 @@
     <string name="monthly">每月</string>
     <string name="downloading_rb_logs">正在下载可复现性日志</string>
     <string name="downloading_download_stats">正在下载下载统计</string>
-    <string name="delete_apk_on_install">安装完成后删除安装包</string>
-    <string name="delete_apk_on_install_summary">在软件安装成功后自动删除安装包</string>
     <string name="proxy_restart_required">需要重新启动软件以应用变更。</string>
     <string name="download_statistics_summary">获取并显示来自 IzzyOnDroid 的每月下载量。禁用此功能将清除已保存的下载统计数据。</string>
     <string name="reproducibility_logs_summary">获取并显示来自 IzzyOnDroid 的可复现构建验证日志。禁用此功能将清除现有的可复现性日志。</string>

@@ -36,6 +36,7 @@
     <string name="root_installer">റൂട്ട് ഇൻസ്റ്റാളർ</string>
     <string name="shizuku_installer">Shizuku ഇൻസ്റ്റാളർ</string>
     <string name="installing">ഇൻസ്റ്റാൾ ചെയ്യുന്നു</string>
+    <string name="installing_FORMAT">%s ഇൻസ്റ്റാൾ ചെയ്യുന്നു…</string>
     <string name="invalid_permissions_error_DESC">അസാധുവായ അനുമതികൾ.</string>
     <string name="invalid_signature_error_DESC">അസാധുവായ ഒപ്പ്.</string>
     <string name="favourites">പ്രിയപ്പെട്ടവ</string>
@@ -55,6 +56,7 @@
     <string name="has_non_free_dependencies">നോൺ-ഫ്രീ ഡിപൻഡൻസികൾ ഉണ്ട്</string>
     <string name="incompatible_api_min_DESC_FORMAT">ഏറ്റവും കുറഞ്ഞ API പതിപ്പ് %d ആണ്.</string>
     <string name="installed">ഇൻസ്റ്റാൾ ചെയ്തു</string>
+    <string name="installed_FORMAT">%s ഇൻസ്റ്റാൾ ചെയ്തു</string>
     <string name="integrity_check_error_DESC">സമഗ്രത പരിശോധിക്കാൻ കഴിഞ്ഞില്ല.</string>
     <string name="invalid_metadata_error_DESC">മെറ്റാഡാറ്റ അസാധുവാണ്.</string>
     <string name="invalid_username_format">അസാധുവായ ഉപയോക്തൃനാമ ഫോർമാറ്റ്</string>

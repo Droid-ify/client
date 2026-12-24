@@ -123,9 +123,10 @@ class UnarchiveWorker @AssistedInject constructor(
 
         installManager.install(
             InstallItem(
-                PackageName(packageName),
-                result.currentItem.release.cacheFileName,
-                unarchiveId,
+                packageName = PackageName(packageName),
+                appName = product.name,
+                installFileName = result.currentItem.release.cacheFileName,
+                unarchiveId = unarchiveId,
             ),
         )
         Result.success()

@@ -73,6 +73,7 @@
     <string name="session_installer">ਸੈਸ਼ਨ ਇੰਸਟਾਲਰ</string>
     <string name="root_installer">ਰੂਟ ਇੰਸਟਾਲਰ</string>
     <string name="installed">ਇੰਸਟਾਲਡ</string>
+    <string name="installed_FORMAT">%s ਇੰਸਟਾਲ ਹੋਇਆ</string>
     <string name="invalid_address">ਅਵੈਧ ਪਤਾ</string>
     <string name="invalid_fingerprint_format">ਅਵੈਧ ਫਿੰਗਰਪ੍ਰਿੰਟ ਫਾਰਮੈਟ</string>
     <string name="invalid_permissions_error_DESC">ਅਵੈਧ ਅਨੁਮਤੀਆਂ।</string>
@@ -187,6 +188,7 @@
     <string name="force_clean_up_DESC">ਬੇਲੋੜੀਆਂ ਫਾਈਲਾਂ ਨੂੰ ਸਾਫ਼ ਕਰਦਾ ਹੈ</string>
     <string name="auto_update">ਐਪਸ ਨੂੰ ਆਟੋ ਅੱਪਡੇਟ ਕਰੋ</string>
     <string name="installing">ਇੰਸਟਾਲ ਕਰ ਰਿਹਾ ਹੈ</string>
+    <string name="installing_FORMAT">%s ਇੰਸਟਾਲ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="enable_repo">ਰਿਪੋਜ਼ਟਰੀ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
     <string name="auto_update_apps">ਅੱਪਡੇਟਾਂ ਨੂੰ ਸਵੈਚਲਿਤ ਤੌਰ \'ਤੇ ਇੰਸਟਾਲ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
     <string name="waiting_to_start_installation">ਇੰਸਟਾਲੇਸ਼ਨ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਉਡੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ…</string>
@@ -215,9 +217,7 @@
     <string name="require_background_access">ਬੈਕਗ੍ਰਾਊਂਡ ਪਹੁੰਚ ਦੀ ਲੋੜ ਹੈ</string>
     <string name="require_background_access_DESC">ਬੈਕਗ੍ਰਾਊਂਡ ਸਿੰਕ ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਚਲਾਉਣ ਲਈ ਬੈਕਗ੍ਰਾਊਂਡ ਪਹੁੰਚ ਦੀ ਲੋੜ ਹੈ</string>
     <string name="uninstalled_application_DESC">%s ਨੂੰ ਅਣਇੰਸਟਾਲ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ</string>
-    <string name="uninstalled_application">ਅਣਇੰਸਟਾਲ ਕੀਤਾ ਗਿਆ</string>
     <string name="ignore_signature">ਦਸਤਖਤ ਨੂੰ ਅਣਡਿੱਠ ਕਰੋ</string>
-    <string name="installation_failed">ਇੰਸਟਾਲੇਸ਼ਨ ਅਸਫਲ ਰਹੀ</string>
     <string name="ignore_signature_summary">LSPosed ਉਪਭੋਗਤਾਵਾਂ ਜਾਂ ਉੱਨਤ ਉਪਭੋਗਤਾਵਾਂ ਲਈ, apk ਸਥਾਪਤ ਕਰਨ ਵੇਲੇ ਹਸਤਾਖਰਾਂ ਦੀ ਤਸਦੀਕ ਨੂੰ ਅਣਡਿੱਠ ਕਰੋ</string>
     <string name="installation_failed_DESC">%s ਨੂੰ ਇੰਸਟਾਲ ਕਰਨਾ ਅਸਫਲ ਰਿਹਾ</string>
     <string name="error_shizuku_service_unavailable">Shizuku ਨਹੀਂ ਚਲ ਰਹੀ</string>

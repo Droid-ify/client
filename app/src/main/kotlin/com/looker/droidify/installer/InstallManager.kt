@@ -3,7 +3,6 @@ package com.looker.droidify.installer
 import android.content.Context
 import android.util.Log
 import com.looker.droidify.data.model.PackageName
-import com.looker.droidify.database.Database
 import com.looker.droidify.datastore.Settings
 import com.looker.droidify.datastore.SettingsRepository
 import com.looker.droidify.datastore.model.InstallerType
@@ -14,9 +13,6 @@ import com.looker.droidify.installer.installers.session.SessionInstaller
 import com.looker.droidify.installer.installers.shizuku.ShizukuInstaller
 import com.looker.droidify.installer.model.InstallItem
 import com.looker.droidify.installer.model.InstallState
-import com.looker.droidify.service.SyncService
-import com.looker.droidify.utility.common.Constants
-import com.looker.droidify.utility.common.cache.Cache
 import com.looker.droidify.utility.common.extension.addAndCompute
 import com.looker.droidify.utility.common.extension.filter
 import com.looker.droidify.utility.common.extension.notificationManager
@@ -24,7 +20,6 @@ import com.looker.droidify.utility.common.extension.updateAsMutable
 import com.looker.droidify.utility.notifications.createInstallNotification
 import com.looker.droidify.utility.notifications.installNotification
 import com.looker.droidify.utility.notifications.removeInstallNotification
-import com.looker.droidify.utility.notifications.updatesAvailableNotification
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -88,7 +83,7 @@ class InstallManager(
                 notificationManager?.installNotification(
                     packageName = item.packageName.name,
                     notification = context.createInstallNotification(
-                        appName = item.packageName.name,
+                        appName = item.appName,
                         state = InstallState.Installing,
                     ),
                 )
@@ -106,27 +101,6 @@ class InstallManager(
                         e,
                     )
                     InstallState.Failed
-                }
-                if (result == InstallState.Installed && installer !is LegacyInstaller) {
-                    if (settings.deleteApkOnInstall) {
-                        val apkFile = Cache.getReleaseFile(context, item.installFileName)
-                        apkFile.delete()
-                    }
-                }
-                if (result == InstallState.Installed && SyncService.autoUpdating) {
-                    val updates = Database.ProductAdapter.getUpdates(settings.ignoreSignature)
-                    when {
-                        updates.isEmpty() -> {
-                            SyncService.autoUpdating = false
-                            notificationManager?.cancel(Constants.NOTIFICATION_ID_UPDATES)
-                        }
-                        updates.map { it.packageName } != SyncService.autoUpdateStartedFor -> {
-                            notificationManager?.notify(
-                                Constants.NOTIFICATION_ID_UPDATES,
-                                updatesAvailableNotification(context, updates),
-                            )
-                        }
-                    }
                 }
                 notificationManager?.removeInstallNotification(item.packageName.name)
                 updateState { put(item.packageName, result) }

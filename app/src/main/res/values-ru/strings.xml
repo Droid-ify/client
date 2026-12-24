@@ -61,6 +61,7 @@
     <string name="install">Установить</string>
     <string name="install_types">Установка</string>
     <string name="installed">Установлено</string>
+    <string name="installed_FORMAT">Установлено %s</string>
     <string name="integrity_check_error_DESC">Невозможно проверить целостность</string>
     <string name="invalid_address">Неправильный адрес</string>
     <string name="invalid_fingerprint_format">Неправильный формат отпечатка</string>
@@ -193,6 +194,7 @@
     <string name="force_clean_up_DESC">Удаление лишних файлов</string>
     <string name="enable_repo">Включить репозиторий</string>
     <string name="installing">Установка</string>
+    <string name="installing_FORMAT">Установка %s…</string>
     <string name="waiting_to_start_installation">Ожидание начала установки…</string>
     <string name="auto_update">Автообновление приложений</string>
     <string name="auto_update_apps">Устанавливать обновления автоматически</string>
@@ -222,10 +224,8 @@
     <string name="require_background_access">Отключите оптимизацию батареи</string>
     <string name="ignore_signature">Не проверять подпись</string>
     <string name="ignore_signature_summary">Не выполнять проверку подписи при установке приложения</string>
-    <string name="installation_failed">Установка не выполнена</string>
     <string name="uninstalled_application_DESC">%s удалено</string>
     <string name="installation_failed_DESC">Невозможно установить %s</string>
-    <string name="uninstalled_application">Удалено</string>
     <string name="insufficient_storage">Недостаточно места</string>
     <string name="insufficient_storage_DESC">Недостаточно свободного места для установки данного приложения</string>
     <string name="error_shizuku_service_unavailable">Shizuku/Sui не работает</string>
@@ -262,8 +262,6 @@
     <string name="requires_authentication">Требуется аутентификация?</string>
     <string name="force_sync_repositories">Принудительно синхронизировать репозитории</string>
     <string name="copy_error_details">Копировать данные ошибки</string>
-    <string name="delete_apk_on_install">Удалять APK после установки</string>
-    <string name="delete_apk_on_install_summary">Автоматически удалять APK-файлы после успешной установки</string>
     <string name="custom_buttons">Пользовательские кнопки</string>
     <string name="custom_buttons_description">Добавление быстрых ссылок на внешние сервисы в разделе подробных сведений о приложении</string>
     <string name="custom_buttons_section">Ссылки на подробные сведения о приложении</string>

@@ -22,6 +22,7 @@
     <string name="session_installer">Taga-install ng Session</string>
     <string name="root_installer">Root Installer</string>
     <string name="installed">Naka-install</string>
+    <string name="installed_FORMAT">Na-install ang %s</string>
     <string name="integrity_check_error_DESC">Hindi masuri ang integridad.</string>
     <string name="invalid_address">Di-wastong address</string>
     <string name="invalid_fingerprint_format">Di-wastong format ng fingerprint</string>
@@ -103,6 +104,7 @@
     <string name="incompatible_with_FORMAT">Hindi tugma sa %s</string>
     <string name="installer">installer</string>
     <string name="installing">Pag-install</string>
+    <string name="installing_FORMAT">Ini-install ang %s…</string>
     <string name="legacy_installer">Legacy na Installer</string>
     <string name="shizuku_installer">Shizuku Installer</string>
     <string name="light">Liwanag</string>

@@ -90,7 +90,11 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
 
         data class Error(val name: String) : State(name)
         data class Cancel(val name: String) : State(name)
-        data class Success(val name: String, val release: Release) : State(name)
+        data class Success(
+            val name: String,
+            val appName: String,
+            val release: Release,
+        ) : State(name)
     }
 
     data class DownloadState(
@@ -172,6 +176,17 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
         fun cancel(packageName: String) {
             cancelTasks(packageName)
             cancelCurrentTask(packageName)
+        }
+
+        fun consumeSuccess(packageName: String) {
+            _downloadState.update {
+                val current = it.currentItem
+                if (current is State.Success && current.packageName == packageName) {
+                    it.copy(currentItem = State.Idle)
+                } else {
+                    it
+                }
+            }
         }
     }
 
@@ -283,6 +298,7 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
             .setAction(MainActivity.ACTION_INSTALL)
             .setData("package:${task.packageName}".toUri())
             .putExtra(MainActivity.EXTRA_CACHE_FILE_NAME, task.release.cacheFileName)
+            .putExtra(MainActivity.EXTRA_APP_NAME, task.name)
             .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
             .toPendingIntent(this)
         val notification = createInstallNotification(
@@ -301,7 +317,7 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
     private suspend fun publishSuccess(task: Task) {
         val currentInstaller = settingsRepository.getInitial().installerType
         updateCurrentQueue { add("") }
-        updateCurrentState(State.Success(task.packageName, task.release))
+        updateCurrentState(State.Success(task.packageName, task.name, task.release))
         val autoInstallWithSessionInstaller =
             SdkCheck.canAutoInstall(task.release.targetSdkVersion) &&
                 currentInstaller == InstallerType.SESSION &&
@@ -314,6 +330,7 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
         ) {
             val installItem = InstallItem(
                 packageName = task.packageName.toPackageName(),
+                appName = task.name,
                 installFileName = task.release.cacheFileName,
             )
             installer install installItem

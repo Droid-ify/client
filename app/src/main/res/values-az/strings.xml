@@ -62,7 +62,9 @@
     <string name="session_installer">Hesab Quraşdırıcısı</string>
     <string name="shizuku_installer">Shizuku Quraşdırıcısı</string>
     <string name="installed">Quraşdırılıb</string>
+    <string name="installed_FORMAT">%s quraşdırıldı</string>
     <string name="installing">Quraşdırılır</string>
+    <string name="installing_FORMAT">%s quraşdırılır…</string>
     <string name="integrity_check_error_DESC">Bütünlük yoxlanılmadı</string>
     <string name="invalid_address">Uyğunsuz ünvan</string>
     <string name="invalid_metadata_error_DESC">Uyğunsuz metadata</string>
@@ -220,9 +222,7 @@
     <string name="shizuku_legacy_installer">köhnə Shizuku quraşdırıcısı</string>
     <string name="shizuku_not_alive">Shizuku çalışmır</string>
     <string name="shizuku_not_installed">Shizuku quraşdırılmayıb</string>
-    <string name="installation_failed">Quraşdırılma uğursuz oldu</string>
     <string name="installation_failed_DESC">%s-ı quraşdırmaq uğursuz oldu</string>
-    <string name="uninstalled_application">Silinmiş</string>
     <string name="uninstalled_application_DESC">%s silindi</string>
     <string name="open_shizuku">Şizuku applikasiyasını aç</string>
     <string name="proxy_port_error_not_int">Proksi port yalnız tam ədəd ola bilər</string>

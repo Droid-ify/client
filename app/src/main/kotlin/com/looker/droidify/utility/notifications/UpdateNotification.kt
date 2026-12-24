@@ -60,4 +60,5 @@ fun updatesAvailableNotification(
             }
         },
     )
+    .setOnlyAlertOnce(true)
     .build()

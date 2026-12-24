@@ -43,6 +43,7 @@
     <string name="install">התקנה</string>
     <string name="session_installer">סשן מתקין</string>
     <string name="installed">הותקן</string>
+    <string name="installed_FORMAT">%s הותקן</string>
     <string name="invalid_metadata_error_DESC">נתוני מטא לא חוקיים</string>
     <string name="invalid_permissions_error_DESC">הרשאות לא חוקיות</string>
     <string name="invalid_signature_error_DESC">חתימה לא חוקית</string>
@@ -183,6 +184,7 @@
     <string name="show_less">הצג פחות</string>
     <string name="io_error_DESC">לא ניתן לבצע פעולות מסוימות</string>
     <string name="installing">התקנה</string>
+    <string name="installing_FORMAT">מתקין את %s…</string>
     <string name="material_you">Material You</string>
     <string name="material_you_desc">השתמש בצבע של- material you</string>
     <string name="waiting_to_start_installation">מחכה להתחיל בהתקנה …</string>
@@ -198,9 +200,7 @@
     <string name="shizuku_not_installed">Shizuku/Sui לא הותקן</string>
     <string name="repository_not_found">המאגר לא נמצא</string>
     <string name="uninstalled_application_DESC">ההתקנה של %s הוסרה</string>
-    <string name="installation_failed">ההתקנה נכשלה</string>
     <string name="installation_failed_DESC">ההתקנה נכשלה %s</string>
-    <string name="uninstalled_application">הוסר</string>
     <string name="ignore_signature">התעלם מאישור חתימה</string>
     <string name="ignore_signature_summary">התעלמות מאימות חתימה בעת התקנת יישום</string>
     <string name="export_repos_title">ייצוא מאגרים</string>

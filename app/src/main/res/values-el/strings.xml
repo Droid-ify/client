@@ -53,6 +53,7 @@
     <string name="install">Εγκατάσταση</string>
     <string name="install_types">Εγκατάσταση</string>
     <string name="installed">Εγκατεστημένα</string>
+    <string name="installed_FORMAT">Έγινε εγκατάσταση %s</string>
     <string name="invalid_address">Μη έγκυρη διεύθυνση</string>
     <string name="invalid_fingerprint_format">Μη έγκυρη μορφή αποτυπώματος</string>
     <string name="invalid_metadata_error_DESC">Μη έγκυρα μεταδεδομένα</string>
@@ -187,6 +188,7 @@
     <string name="force_clean_up_DESC">Καθαρίζει τα περιττά αρχεία</string>
     <string name="enable_repo">Ενεργοποίηση αποθετηρίου</string>
     <string name="installing">Εγκαθίσταται</string>
+    <string name="installing_FORMAT">Γίνεται εγκατάσταση %s…</string>
     <string name="waiting_to_start_installation">Εγκατάσταση σε ουρά…</string>
     <string name="auto_update">Αυτόματη ενημέρωση εφαρμογών</string>
     <string name="auto_update_apps">Αυτόματη εγκατάσταση ενημερώσεων</string>
@@ -214,9 +216,7 @@
     <string name="cannot_open_link">Αδυναμία ανοίγματος συνδέσμου</string>
     <string name="require_background_access">Απενεργοποίηση βελτιστοποίησης μπαταρίας</string>
     <string name="require_background_access_DESC">Απαιτείται απενεργοποίηση βελτιστοποίησης μπαταρίας για να τρέχει σωστά ο συγχρονισμός παρασκηνίου</string>
-    <string name="installation_failed">Η εγκατάσταση απέτυχε</string>
     <string name="installation_failed_DESC">Η εγκατάσταση του %s απέτυχε</string>
-    <string name="uninstalled_application">Απεγκαταστάθηκε</string>
     <string name="uninstalled_application_DESC">Το %s απεγκαταστάθηκε</string>
     <string name="ignore_signature">Αγνόηση επαλήθευσης υπογραφής</string>
     <string name="ignore_signature_summary">Αγνοήστε την επαλήθευση υπογραφής κατά την εγκατάσταση εφαρμογής</string>
@@ -238,8 +238,6 @@
     <string name="always_choose">Πάντα επιλογή</string>
     <string name="select_installer">Επιλέξτε εγκαταστάτη</string>
     <string name="label_sdk_version">Στοχεύει: Android %1$s | Ελάχιστο: Android %2$s</string>
-    <string name="delete_apk_on_install">Διαγραφή APK μετά την εγκατάσταση</string>
-    <string name="delete_apk_on_install_summary">Διαγράψτε αυτόματα αρχεία APK μετά από επιτυχή εγκατάσταση</string>
     <string name="proxy_restart_required">Απαιτείται επανεκκίνηση για να τεθούν σε ισχύ οι αλλαγές.</string>
     <string name="requires_authentication">Απαιτείται ταυτοποίηση;</string>
     <string name="repository_not_synced_or_enabled">Αποθετήριο ούτε είναι ενεργό ούτε συγχρονίζεται</string>

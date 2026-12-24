@@ -81,6 +81,7 @@
     <string name="root_installer">Ar root piekļuves tiesībām uzstādīšanu</string>
     <string name="shizuku_installer">Shizuku/Sui uzstādīšanu</string>
     <string name="installed">Uzstādītās</string>
+    <string name="installed_FORMAT">Uzstādīts %s</string>
     <string name="integrity_check_error_DESC">Nevarēja pārbaudīt integritāti</string>
     <string name="invalid_metadata_error_DESC">Nederīgi metadati</string>
     <string name="invalid_permissions_error_DESC">Nederīgas atļaujas</string>
@@ -185,6 +186,7 @@
     <string name="auto_update">Automātiski atjaunināt lietotnes</string>
     <string name="auto_update_apps">Automātiski uzstādīt atjauninājumus</string>
     <string name="installing">Uzstāda</string>
+    <string name="installing_FORMAT">Uzstāda %s…</string>
     <string name="waiting_to_start_installation">Gaida uzstādīšanas sākšanu…</string>
     <string name="favourites">Iecienītākie</string>
     <string name="enable_repo">Iespējot repozitoriju</string>
@@ -214,9 +216,7 @@
     <string name="insufficient_storage">Nepietiek uzglabāšanas vietas</string>
     <string name="insufficient_storage_DESC">Nav pietiekami daudz brīvas vietas, lai uzstādītu šo lietotni</string>
     <string name="shizuku_not_installed">Shizuku/Sui nav uzstādīts⁣</string>
-    <string name="installation_failed">Neizdevās uzstādīt</string>
     <string name="installation_failed_DESC">Neizdevās uzstādīt %s</string>
-    <string name="uninstalled_application">Noņemta</string>
     <string name="uninstalled_application_DESC">%s noņemta</string>
     <string name="ignore_signature_summary">Neveikt paraksta pārbaudi, kad uzstāda lietotni</string>
     <string name="home_screen_swiping">Iespējot sadaļas nomaiņu pavelkot ar pirkstu</string>
@@ -241,8 +241,6 @@
     <string name="select_installer">Atlasīt uzstādītāju</string>
     <string name="label_sdk_version">Mērķa SDK versija: Android %1$s | Minimālā SDK versija: Android %2$s</string>
     <string name="legacyInstallerComponent">Novecojušais uzstādītāja komponents</string>
-    <string name="delete_apk_on_install">Dzēst APK pēc uzstādīšanas</string>
-    <string name="delete_apk_on_install_summary">Automātiski dzēš APK datnes pēc veiksmīgas uzstādīšanas</string>
     <string name="repository_not_synced_or_enabled">Repozitorijs nav ne iespējots, ne sinhronizēts</string>
     <string name="action_sync_repo">Sinhronizēt</string>
     <string name="action_enable_repo">Iespējot</string>

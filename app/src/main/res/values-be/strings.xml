@@ -75,12 +75,14 @@
     <string name="permissions">Дазволы</string>
     <string name="new_updates_available">Даступныя новыя версіі</string>
     <string name="installing">Усталяванне</string>
+    <string name="installing_FORMAT">Усталяванне %s…</string>
     <string name="incompatible_platforms_DESC_FORMAT">Архітэктура вашай прылады (%1$s) не падтрымліваецца.Падтрымліваюцца архітэктуры: %2$s</string>
     <string name="repository_unreachable">Рэпазіторый недаступны</string>
     <string name="incompatible_features_DESC">Адсутныя функцыі</string>
     <string name="no_applications_available">Няма даступных праграм</string>
     <string name="password_missing">Пароль адсутнічае</string>
     <string name="installed">Усталявана</string>
+    <string name="installed_FORMAT">Усталявана %s</string>
     <string name="name">Назва</string>
     <string name="connection_error_DESC">Не ўдалося падключыцца да сервера</string>
     <string name="proxy_port">Порт проксі</string>
@@ -220,8 +222,6 @@
     <string name="has_tethered_network">Залежыць ад вызначанай сеткавай службы</string>
     <string name="require_background_access">Адключыце аптымізацыі батарэі</string>
     <string name="require_background_access_DESC">Для правільнай працы фонавай сінхранізацыі патрабуецца адключэнне аптымізацыі батарэі</string>
-    <string name="installation_failed">Не ўдалося ўсталяваць</string>
-    <string name="uninstalled_application">Праграма выдалена</string>
     <string name="uninstalled_application_DESC">«%s» выдалена</string>
     <string name="ignore_signature">Ігнараваць подпіс</string>
     <string name="installation_failed_DESC">Не ўдалося ўсталяваць %s</string>
@@ -244,8 +244,6 @@
     <string name="always_choose">Заўсёды выбіраць</string>
     <string name="select_installer">Выбраць усталёўшчык</string>
     <string name="label_unknown_sdk">Невядомая (%d)</string>
-    <string name="delete_apk_on_install">Выдаляць APK пасля ўсталявання</string>
-    <string name="delete_apk_on_install_summary">Аўтаматычна выдаляць APK-файлы пасля паспяховага ўсталявання</string>
     <string name="proxy_restart_required">Патрабуецца перазапуск, каб змены набылі моц.</string>
     <string name="requires_authentication">Патрабуецца аўтэнтыфікацыя?</string>
     <string name="repository_not_synced_or_enabled">Рэпазіторый не ўключаны і не сінхранізаваны</string>

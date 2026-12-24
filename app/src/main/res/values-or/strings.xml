@@ -103,6 +103,7 @@
     <string name="install_types">"ଇନଷ୍ଟଲ୍ ର  ପ୍ରକାର ଗୁଡିକ"</string>
     <string name="root_installer">Root ସଂସ୍ଥାପକ</string>
     <string name="installed">ସଂସ୍ଥାପିତ</string>
+    <string name="installed_FORMAT">%s ଇନଷ୍ଟଲ ହୋଇଗଲା</string>
     <string name="integrity_check_error_DESC">ଅଖଣ୍ଡତା ଯାଞ୍ଚ କରିହେଲା ନାହିଁ ।</string>
     <string name="invalid_address">ଅବୈଧ ଠିକଣା</string>
     <string name="invalid_fingerprint_format">ଅବୈଧ ଆଙ୍ଗୁଠି ଛାପ</string>
@@ -189,6 +190,7 @@
     <string name="auto_update">ଅଟୋ ଅପଡେଟ୍ ଆପ୍ସ</string>
     <string name="auto_update_apps">ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଆପ୍ ଗୁଡିକ ସଂସ୍ଥାପନ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ</string>
     <string name="installing">ସଂସ୍ଥାପନ କରୁଅଛି</string>
+    <string name="installing_FORMAT">%s ଇନଷ୍ଟଲ ହେଉଛି…</string>
     <string name="waiting_to_start_installation">ସ୍ଥାପନ ଆରମ୍ଭ କରିବାକୁ ଅପେକ୍ଷା…</string>
     <string name="has_non_free_components">ଅଣ ମୁକ୍ତ ଉପାଦାନଗୁଡ଼ିକ ଅଛି</string>
     <string name="socket_error_DESC">ସର୍ଭର ନୂତନ ପ୍ୟାକେଟ ପ୍ରଦାନ କରିବାରେ ବିଫଳ ହୋଇଛି ।</string>
@@ -218,8 +220,6 @@
     <string name="require_background_access_DESC">ବ୍ୟାକଗ୍ରାଉଣ୍ଡ ସିଙ୍କ ସଠିକ୍ ଭାବରେ ଚଲାଇବା ପାଇଁ Background access ଆବଶ୍ୟକ</string>
     <string name="uninstalled_application_DESC">%s ଅନ-ଇନଷ୍ଟଲ କରିଦିଆଯାଇଛି</string>
     <string name="insufficient_storage">ଅଯଥେଷ୍ଟ ଜାଗା</string>
-    <string name="installation_failed">ଇନଷ୍ଟଲ ଅସଫଳ</string>
-    <string name="uninstalled_application">ଅନ୍-ଇନଷ୍ଟଲ୍ ହୋଇ ଯାଇଛି</string>
     <string name="installation_failed_DESC">%s ଇନସ୍ଟଲ କରିବାରେ ଅସଫଳ</string>
     <string name="insufficient_storage_DESC">ଏହି ଆପ୍ଲିକସନ୍ କୁ ଇନଷ୍ଟଲ୍ କରିବା ପାଇଁ ଆପଣଙ୍କ ଫୋନ୍ ରେ ଯଥ୍ୟେଷ୍ଟ ଜାଗା ନାହି।କିଛି ଜାଗା ସଫା କରି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
 </resources>

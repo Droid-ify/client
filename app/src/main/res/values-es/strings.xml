@@ -61,6 +61,7 @@
     <string name="install">Instalar</string>
     <string name="install_types">Instalación</string>
     <string name="installed">Instalado</string>
+    <string name="installed_FORMAT">%s instalado</string>
     <string name="integrity_check_error_DESC">No se ha podido comprobar la integridad</string>
     <string name="invalid_address">Dirección inválida</string>
     <string name="invalid_fingerprint_format">Formato de huella digital inválido</string>
@@ -190,6 +191,7 @@
     <string name="force_clean_up_DESC">Limpiar archivos redundantes</string>
     <string name="enable_repo">Habilitar repositorio</string>
     <string name="installing">Instalando</string>
+    <string name="installing_FORMAT">Instalando %s…</string>
     <string name="waiting_to_start_installation">Instalación en cola…</string>
     <string name="auto_update">Actualizar automáticamente las aplicaciones</string>
     <string name="auto_update_apps">Instalar actualizaciones automáticamente</string>
@@ -221,8 +223,6 @@
     <string name="ignore_signature_summary">Ignorar la verificación de firma al instalar una app</string>
     <string name="installation_failed_DESC">No se pudo instalar %s</string>
     <string name="uninstalled_application_DESC">%s ha sido desinstalada</string>
-    <string name="installation_failed">Instalación fallida</string>
-    <string name="uninstalled_application">Desinstalada</string>
     <string name="insufficient_storage">Espacio insuficiente</string>
     <string name="insufficient_storage_DESC">No hay suficiente espacio libre en el dispositivo para instalar esta aplicación</string>
     <string name="error_shizuku_not_granted_DESC">El permiso Shizuku/Sui no se ha concedido</string>
@@ -259,8 +259,6 @@
     <string name="requires_authentication">¿Requiere autenticación?</string>
     <string name="force_sync_repositories">Forzar sincronización de repositorios</string>
     <string name="copy_error_details">Copiar detalles del error</string>
-    <string name="delete_apk_on_install">Eliminar el APK tras la instalación</string>
-    <string name="delete_apk_on_install_summary">Eliminar automáticamente los archivos APK después de una instalación exitosa</string>
     <string name="custom_buttons">Botones personalizados</string>
     <string name="custom_buttons_description">Añadir enlaces rápidos a servicios externos en detalles de aplicaciones</string>
     <string name="custom_buttons_section">Links de detalle de app</string>

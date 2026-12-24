@@ -73,6 +73,7 @@
     <string name="install_types">インストールほうしき</string>
     <string name="installer">インストーラー</string>
     <string name="installed">インストールじみ</string>
+    <string name="installed_FORMAT">%s インストールさびたん</string>
     <string name="integrity_check_error_DESC">せいごうゆいかくにんなやびらんたん。</string>
     <string name="invalid_address">んーかやーアドレス</string>
     <string name="invalid_fingerprint_format">んーかやーフィンガープリントけいしき</string>
@@ -182,6 +183,7 @@
     <string name="auto_update">アプリじちゃーっしアップデートすん</string>
     <string name="auto_update_apps">アップデートじちゃーてぃきんかいインストールするぐとぅさびーん</string>
     <string name="installing">インストール</string>
+    <string name="installing_FORMAT">%s インストールちゅう…</string>
     <string name="waiting_to_start_installation">インストールかいしすしまっちょーいびーん…</string>
     <string name="favourites">うきーがいー</string>
     <string name="material_you">Material You</string>

@@ -67,6 +67,7 @@ object DatastoreModule {
         scope = scope,
         ioDispatcher = dispatcher,
         json = Json {
+            ignoreUnknownKeys = true
             encodeDefaults = true
             prettyPrint = true
         },

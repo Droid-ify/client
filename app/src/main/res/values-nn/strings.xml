@@ -42,6 +42,7 @@
     <string name="root_installer">Rot</string>
     <string name="shizuku_installer">Shizuku</string>
     <string name="installed">Innlagd</string>
+    <string name="installed_FORMAT">%s er innlagd</string>
     <string name="integrity_check_error_DESC">Kunne ikkje granske filas gildskap.</string>
     <string name="invalid_permissions_error_DESC">Urette tilgjenge.</string>
     <string name="invalid_signature_error_DESC">Urett underskrift.</string>
@@ -187,6 +188,7 @@
     <string name="material_you_desc">Nytt «Material You»-letar</string>
     <string name="material_you">Material You</string>
     <string name="installing">Legg inn</string>
+    <string name="installing_FORMAT">Legg inn %s …</string>
     <string name="waiting_to_start_installation">Ventar på å leggja inn …</string>
     <string name="auto_update">Oppdater appane sjølvverkande</string>
     <string name="auto_update_apps">Røyn å leggja inn oppdateringar sjølvverkande</string>

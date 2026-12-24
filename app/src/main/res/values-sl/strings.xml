@@ -37,6 +37,7 @@
     <string name="incompatible_features_DESC">Manjkajoče funkcije.</string>
     <string name="incompatible_platforms_DESC_FORMAT">Vaša platforma %1$s ni podprta. Podprte platforme: %2$s.</string>
     <string name="installed">Nameščeno</string>
+    <string name="installed_FORMAT">Nameščeno %s</string>
     <string name="incompatible_versions_summary">Oglejte si različice aplikacij, ki niso združljive z napravo</string>
     <string name="install_types">Vrste namestitve</string>
     <string name="install">Namesti</string>
@@ -193,6 +194,7 @@
     <string name="enable_repo">Aktiviraj skladišče</string>
     <string name="force_clean_up_DESC">Odstrani podvojene datoteke</string>
     <string name="installing">Nameščanje</string>
+    <string name="installing_FORMAT">Nameščanje %s …</string>
     <string name="waiting_to_start_installation">Čakanje na začetek namestitve …</string>
     <string name="auto_update">Samodejno posodobite aplikacije</string>
     <string name="auto_update_apps">Poskusite samodejno namestiti posodobitve</string>

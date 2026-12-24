@@ -60,6 +60,7 @@ class MainActivity : AppCompatActivity() {
         const val ACTION_INSTALL = "${BuildConfig.APPLICATION_ID}.intent.action.INSTALL"
         const val EXTRA_CACHE_FILE_NAME =
             "${BuildConfig.APPLICATION_ID}.intent.extra.CACHE_FILE_NAME"
+        const val EXTRA_APP_NAME = "${BuildConfig.APPLICATION_ID}.intent.extra.APP_NAME"
     }
 
     private val notificationPermission =
@@ -276,6 +277,7 @@ class MainActivity : AppCompatActivity() {
                     val cacheFile = intent.getStringExtra(EXTRA_CACHE_FILE_NAME) ?: return
                     val installItem = InstallItem(
                         packageName = packageName.toPackageName(),
+                        appName = intent.getStringExtra(EXTRA_APP_NAME) ?: packageName,
                         installFileName = cacheFile,
                     )
                     lifecycleScope.launch { installer install installItem }

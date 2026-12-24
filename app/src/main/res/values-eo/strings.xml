@@ -64,6 +64,7 @@
     </plurals>
     <string name="could_not_sync_FORMAT">Ne eblis sinkronigi: %s</string>
     <string name="installing">Instalado</string>
+    <string name="installing_FORMAT">Instalado de %s…</string>
     <string name="incompatible_platforms_DESC_FORMAT">Via arkitekturo de procesoro (%1$s) ne estas subtenata. Subtenataj arkitekturoj: %2$s.</string>
     <string name="repository_unreachable">Deponejo neatingebla</string>
     <string name="username_missing">Uzantnomo mankas</string>
@@ -80,6 +81,7 @@
     <string name="material_you">Material You</string>
     <string name="waiting_to_start_installation">Instalado envicigita…</string>
     <string name="installed">Instalita</string>
+    <string name="installed_FORMAT">Instalita: %s</string>
     <string name="name">Nomo</string>
     <string name="signed_using_unsafe_algorithm">Subskribite per nesekura algoritmo</string>
     <string name="connection_error_DESC">Ne eblis konekti al servilo</string>
@@ -212,8 +214,6 @@
     <string name="import_repos_DESC">Enporti ĉiujn deponejojn el dosiero</string>
     <string name="cannot_open_link">Ne povas malfermi ligilon</string>
     <string name="uninstalled_application_DESC">%s estas malinstalita</string>
-    <string name="uninstalled_application">Malinstalita</string>
-    <string name="installation_failed">Instalado malsukcesis</string>
     <string name="installation_failed_DESC">Ne eblis instali: %s</string>
     <string name="ignore_signature">Ignori kontroladon de subskriboj</string>
     <string name="ignore_signature_summary">Ignori konfirmadon de subskribo dum instalado de aplikaĵo</string>
@@ -227,8 +227,6 @@
     <string name="error_shizuku_not_installed">Shizuku/Sui ne instalita</string>
     <string name="error_shizuku_not_installed_DESC">La aplikaĵo Shizuku/Sui ne estas instalita</string>
     <string name="legacyInstallerComponent">Malnova komponanto por instalado</string>
-    <string name="delete_apk_on_install">Forigi dosieron APK post instalado</string>
-    <string name="delete_apk_on_install_summary">Aŭtomate forigi dosierojn APK post sukcesa instalado</string>
     <string name="unspecified">Nespecifa</string>
     <string name="insufficient_storage">Nesufiĉa memorspaco</string>
     <string name="insufficient_storage_DESC">Ne estas sufiĉa konserva memoro por instali ĉi tiun aplikaĵon</string>

@@ -168,6 +168,7 @@
     <string name="root_installer">Šakninė diegimo programa</string>
     <string name="shizuku_installer">Shizuku diegimo programa</string>
     <string name="installed">Įdiegta</string>
+    <string name="installed_FORMAT">Įdiegta %s</string>
     <string name="incompatible_versions_summary">Rodyti su įrenginiu nesuderinamas programėlės versijas</string>
     <string name="incompatible_with_FORMAT">Nesuderinama su %s</string>
     <string name="legacy_installer">Senoji diegimo programa</string>
@@ -188,6 +189,7 @@
     <string name="auto_update">Automatinis programų atnaujinimas</string>
     <string name="auto_update_apps">Pabandykite automatiškai įdiegti naujinimus</string>
     <string name="installing">Diegimas</string>
+    <string name="installing_FORMAT">Diegiama %s…</string>
     <string name="waiting_to_start_installation">Laukiama, kol bus pradėtas diegimas…</string>
     <string name="favourites">Mėgstamiausi</string>
     <string name="repository_unreachable">Saugykla nepasiekiama</string>

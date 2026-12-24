@@ -67,6 +67,7 @@
     <string name="incompatible_with_FORMAT">%s-al nem kompatibilis</string>
     <string name="install">Telepítés</string>
     <string name="installed">Telepítve</string>
+    <string name="installed_FORMAT">%s telepítve</string>
     <string name="integrity_check_error_DESC">Integritás ellenőrzése sikertelen</string>
     <string name="invalid_address">Érvénytelen cím</string>
     <string name="invalid_fingerprint_format">Érvénytelen ujjlenyomat formátum</string>
@@ -181,6 +182,7 @@
     <string name="io_error_DESC">Bizonyos műveleteket nem lehet végrehajtani</string>
     <string name="auto_update_apps">Telepítse automatikusan a frissítéseket</string>
     <string name="installing">Telepítés alatt</string>
+    <string name="installing_FORMAT">%s telepítése…</string>
     <string name="waiting_to_start_installation">Telepítés várakozik…</string>
     <string name="favourites">Kedvencek</string>
     <string name="force_clean_up_DESC">Eltakarítja a fölösleges fájlokat</string>
@@ -215,9 +217,7 @@
     <string name="require_background_access">Akkumulátoroptimalizálás letiltása</string>
     <string name="require_background_access_DESC">Az akkumulátoroptimalizálás kikapcsolása szükséges a háttérszinkronizálás megfelelő működéséhez</string>
     <string name="ignore_signature_summary">Aláírás figyelmen kívül hagyása az alkalmazás telepítésekor</string>
-    <string name="installation_failed">Sikertelen telepítés</string>
     <string name="installation_failed_DESC">%s telepítése sikertelen</string>
-    <string name="uninstalled_application">Eltávolítva</string>
     <string name="uninstalled_application_DESC">%s eltávolításra került</string>
     <string name="ignore_signature">Aláírás figyelmen kívül hagyása</string>
     <string name="error_shizuku_not_granted">Hiányzó Shizuku/Sui engedély</string>
@@ -256,8 +256,6 @@
     <string name="requires_authentication">Hitelesítés szükséges?</string>
     <string name="force_sync_repositories">Tárolók kényszerített szinkronizálása</string>
     <string name="copy_error_details">Hiba részleteinek másolása</string>
-    <string name="delete_apk_on_install">APK törlése telepítéskor</string>
-    <string name="delete_apk_on_install_summary">APK-fájlok automatikus törlése a sikeres telepítés után</string>
     <string name="custom_buttons">Egyéni gombok</string>
     <string name="custom_buttons_description">Gyors hivatkozások hozzáadása külső szolgáltatásokhoz az alkalmazás részleteinél</string>
     <string name="custom_buttons_section">Alkalmazás részleteinek hivatkozásai</string>

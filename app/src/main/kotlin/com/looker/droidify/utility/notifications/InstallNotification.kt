@@ -45,42 +45,41 @@ fun Context.createInstallNotification(
             setOngoing(false)
             setOnlyAlertOnce(true)
             setColor(Color.GREEN)
-            val (title, text) = if (isUninstall) {
-                setTimeoutAfter(SUCCESS_TIMEOUT)
-                setSmallIcon(R.drawable.ic_delete)
-                getString(R.string.uninstalled_application) to
-                    getString(R.string.uninstalled_application_DESC, appName)
-            } else {
-                when (state) {
-                    InstallState.Failed -> {
-                        setSmallIcon(R.drawable.ic_bug_report)
-                        getString(R.string.installation_failed) to
+            when (state) {
+                InstallState.Failed -> {
+                    setSmallIcon(R.drawable.ic_bug_report)
+                    setContentTitle(
+                        if (isUninstall) {
+                            "${getString(R.string.uninstall)} · $appName"
+                        } else {
                             getString(R.string.installation_failed_DESC, appName)
-                    }
+                        },
+                    )
+                }
 
-                    InstallState.Pending -> {
-                        setSmallIcon(R.drawable.ic_download)
-                        getString(R.string.downloaded_FORMAT, appName) to
-                            getString(R.string.tap_to_install_DESC)
-                    }
+                InstallState.Pending -> {
+                    setSmallIcon(R.drawable.ic_download)
+                    setContentTitle(getString(R.string.downloaded_FORMAT, appName))
+                    setContentText(getString(R.string.tap_to_install_DESC))
+                }
 
-                    InstallState.Installing -> {
-                        setSmallIcon(R.drawable.ic_download)
-                        setProgress(-1, -1, true)
-                        getString(R.string.installing) to
-                            appName
-                    }
+                InstallState.Installing -> {
+                    setSmallIcon(R.drawable.ic_download)
+                    setProgress(0, 0, true)
+                    setContentTitle(getString(R.string.installing_FORMAT, appName))
+                }
 
-                    InstallState.Installed -> {
-                        setTimeoutAfter(SUCCESS_TIMEOUT)
+                InstallState.Installed -> {
+                    setTimeoutAfter(SUCCESS_TIMEOUT)
+                    if (isUninstall) {
+                        setSmallIcon(R.drawable.ic_delete)
+                        setContentTitle(getString(R.string.uninstalled_application_DESC, appName))
+                    } else {
                         setSmallIcon(R.drawable.ic_check)
-                        getString(R.string.installed) to
-                            appName
+                        setContentTitle(getString(R.string.installed_FORMAT, appName))
                     }
                 }
             }
-            setContentTitle(title)
-            setContentText(text)
             block()
         }
         .build()

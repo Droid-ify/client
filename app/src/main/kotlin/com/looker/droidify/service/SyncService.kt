@@ -80,9 +80,6 @@ class SyncService : ConnectionService<SyncService.Binder>() {
 
         val syncState = MutableSharedFlow<State>()
 
-        var autoUpdating = false
-        var autoUpdateStartedFor: List<String> = emptyList()
-
         fun forceSyncAll(context: Context) {
             Database.RepositoryAdapter.getAll().forEach {
                 if (it.lastModified.isNotEmpty() || it.entityTag.isNotEmpty()) {
@@ -601,11 +598,7 @@ class SyncService : ConnectionService<SyncService.Binder>() {
                         updatesAvailableNotification(this, updates),
                     )
                 }
-                if (settings.autoUpdate) {
-                    autoUpdating = true
-                    autoUpdateStartedFor = updates.map { it.packageName }
-                    updateAllAppsInternal(updates)
-                }
+                if (settings.autoUpdate) updateAllAppsInternal(updates)
             }
 
             syncState.emit(State.Finish)

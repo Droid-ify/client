@@ -55,6 +55,7 @@
     <string name="root_installer">Instal·lador d\'arrel</string>
     <string name="shizuku_installer">Shizuku Instal·lador</string>
     <string name="installed">Instal·lat</string>
+    <string name="installed_FORMAT">Instal·lat %s</string>
     <string name="integrity_check_error_DESC">No podria comprovar enteresa.</string>
     <string name="invalid_address">Adreça nul·la</string>
     <string name="invalid_fingerprint_format">Format d\'empremta digital nul·la</string>
@@ -193,6 +194,7 @@
     <string name="enable_repo">Habiliteu el repositori</string>
     <string name="waiting_to_start_installation">S\'està esperant per iniciar la instal·lació…</string>
     <string name="installing">Instal·lació</string>
+    <string name="installing_FORMAT">Instal·lant %s…</string>
     <string name="import_settings_DESC">Importa configuració i preferits des de fitxer</string>
     <string name="has_tethered_network">Enllaçat a un determinat servei de xarxa</string>
     <string name="import_export">Importa/Exporta</string>

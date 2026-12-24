@@ -31,7 +31,6 @@ import javax.inject.Inject
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.mapNotNull
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
 
 @HiltViewModel
 class AppDetailViewModel @Inject constructor(
@@ -82,23 +81,14 @@ class AppDetailViewModel @Inject constructor(
             )
         }.asStateFlow(AppDetailUiState())
 
-    fun shizukuState(context: Context): ShizukuState? {
-        val isSelected =
-            runBlocking { settingsRepository.getInitial().installerType == InstallerType.SHIZUKU }
+    suspend fun shizukuState(context: Context): ShizukuState? {
+        val isSelected = settingsRepository.getInitial().installerType == InstallerType.SHIZUKU
         if (!isSelected) return null
         val isAlive = isShizukuAlive()
         val isSuiAvailable = isSuiAvailable()
         if (isSuiAvailable) return null
 
-        val isGranted = if (isAlive) {
-            if (isShizukuGranted()) {
-                true
-            } else {
-                runBlocking { requestPermissionListener() }
-            }
-        } else {
-            false
-        }
+        val isGranted = isAlive && (isShizukuGranted() || requestPermissionListener())
         return ShizukuState(
             isNotInstalled = !isShizukuInstalled(context),
             isNotGranted = !isGranted,
@@ -122,10 +112,11 @@ class AppDetailViewModel @Inject constructor(
         }
     }
 
-    fun installPackage(packageName: String, fileName: String) {
+    fun installPackage(packageName: String, appName: String, fileName: String) {
         viewModelScope.launch {
             val installItem = InstallItem(
                 packageName = packageName.toPackageName(),
+                appName = appName,
                 installFileName = fileName,
             )
             installer install installItem

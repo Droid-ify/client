@@ -140,6 +140,7 @@
     <string name="incompatible_versions_summary">Pokaż wersje aplikacji niekompatybilne z urządzeniem</string>
     <string name="install_types">Instalacja</string>
     <string name="installed">Zainstalowano</string>
+    <string name="installed_FORMAT">Zainstalowano %s</string>
     <string name="invalid_address">Nieprawidłowy adres</string>
     <string name="invalid_metadata_error_DESC">Nieprawidłowe metadane</string>
     <plurals name="new_updates_DESC_FORMAT">
@@ -189,6 +190,7 @@
     <string name="material_you">Silnik motywu Monet</string>
     <string name="enable_repo">Włącz repozytorium</string>
     <string name="installing">Instalowanie</string>
+    <string name="installing_FORMAT">Instalowanie %s…</string>
     <string name="waiting_to_start_installation">Oczekiwanie na rozpoczęcie instalacji…</string>
     <string name="favourites">Ulubione</string>
     <string name="force_clean_up">Wymuś oczyszczenie</string>
@@ -220,9 +222,7 @@
     <string name="cannot_open_link">Nie można otworzyć łącza</string>
     <string name="require_background_access_DESC">Aby synchronizacja w tle działała poprawnie, wymagane jest wyłączenie optymalizacji baterii</string>
     <string name="require_background_access">Wyłącz optymalizacje baterii</string>
-    <string name="installation_failed">Instalacja nie powiodła się</string>
     <string name="installation_failed_DESC">Nie udało się zainstalować %s</string>
-    <string name="uninstalled_application">Odinstalowano</string>
     <string name="uninstalled_application_DESC">Aplikacja %s została odinstalowana</string>
     <string name="ignore_signature">Ignoruj weryfikację sygnatury</string>
     <string name="ignore_signature_summary">Ignoruj weryfikację sygnatury podczas instalacji aplikacji</string>
@@ -244,8 +244,6 @@
     <string name="always_choose">Zawsze wybieraj</string>
     <string name="select_installer">Wybór instalatora</string>
     <string name="label_sdk_version">Docelowy: Android %1$s | Minimum: Android %2$s</string>
-    <string name="delete_apk_on_install">Usuń plik APK po zainstalowaniu</string>
-    <string name="delete_apk_on_install_summary">Automatycznie usuwa pliki APK po udanej instalacji</string>
     <string name="requires_authentication">Czy wymaga uwierzytelniania?</string>
     <string name="repository_not_synced_or_enabled">Repozytorium nie jest ani włączone, ani zsynchronizowane</string>
     <string name="action_sync_repo">Synchronizuj</string>

@@ -83,6 +83,7 @@
     <string name="root_installer">रूट इंस्टालर</string>
     <string name="shizuku_installer">शिज़ुकु इंस्टालर</string>
     <string name="installed">स्थापित</string>
+    <string name="installed_FORMAT">%s इंस्टॉल किया गया</string>
     <string name="integrity_check_error_DESC">अखंडता की जांच नहीं कर सका।</string>
     <string name="invalid_metadata_error_DESC">अमान्य मेटाडेटा.</string>
     <string name="invalid_permissions_error_DESC">अमान्य अनुमतियां।</string>
@@ -190,6 +191,7 @@
     <string name="auto_update_apps">अपडेटस को स्वचालित रूप से इंस्टॉल करने का प्रयास करें</string>
     <string name="enable_repo">रिपॉजिटरी को सक्षम करें</string>
     <string name="installing">इंस्टॉल कर रहा है</string>
+    <string name="installing_FORMAT">%s इंस्टॉल हो रहा है…</string>
     <string name="has_non_free_components">गैर-मुक्त घटक हैं</string>
     <string name="socket_error_DESC">सर्वर नया पैकेट प्रदान करने में विफल रहा।</string>
     <string name="connection_error_DESC">सर्वर से कनेक्ट नहीं हो सका</string>
@@ -215,10 +217,8 @@
     <string name="require_background_access">पृष्ठभूमि पहुंच की आवश्यकता है</string>
     <string name="require_background_access_DESC">पृष्ठभूमि समन्वयन को ठीक से चलाने के लिए पृष्ठभूमि पहुँच आवश्यक है</string>
     <string name="uninstalled_application_DESC">%s अनइंस्टॉल कर दिया गया है</string>
-    <string name="installation_failed">इंस्टालेशन असफल</string>
     <string name="ignore_signature">हस्ताक्षर को अनदेखा करें</string>
     <string name="ignore_signature_summary">LSPosed उपयोगकर्ताओं या उन्नत उपयोगकर्ताओं के लिए एपीके इंस्टॉल करते समय हस्ताक्षर सत्यापन को अनदेखा करें</string>
-    <string name="uninstalled_application">अनइंस्टॉल किया गया</string>
     <string name="installation_failed_DESC">%s इंस्टॉल करने में विफल</string>
     <string name="label_unknown_sdk">अज्ञात (%d)</string>
     <string name="insufficient_storage">अपर्याप्त जगह</string>

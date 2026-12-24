@@ -61,6 +61,7 @@
     <string name="install">Instalar</string>
     <string name="install_types">Instalação</string>
     <string name="installed">Instalado</string>
+    <string name="installed_FORMAT">Instalado %s</string>
     <string name="integrity_check_error_DESC">Não foi possível verificar a integridade</string>
     <string name="invalid_address">Endereço inválido</string>
     <string name="invalid_fingerprint_format">Formato de fingerprint inválido</string>
@@ -190,6 +191,7 @@
     <string name="repository_unreachable">Repositório inacessível</string>
     <string name="enable_repo">Ativar o repositório</string>
     <string name="installing">Instalando</string>
+    <string name="installing_FORMAT">Instalando %s…</string>
     <string name="waiting_to_start_installation">Aguardando para iniciar a instalação…</string>
     <string name="auto_update">Atualizar apps automaticamente</string>
     <string name="auto_update_apps">Instalar atualizações automaticamente</string>
@@ -217,9 +219,7 @@
     <string name="has_tethered_network">Depende de uma determinada instância de um serviço de rede</string>
     <string name="require_background_access_DESC">É necessário desativar as otimizações de bateria para que a sincronização em segundo plano funcione corretamente</string>
     <string name="require_background_access">Desativar as otimizações de bateria</string>
-    <string name="installation_failed">Falha na instalação</string>
     <string name="installation_failed_DESC">Falha ao instalar %s</string>
-    <string name="uninstalled_application">Desinstalado</string>
     <string name="uninstalled_application_DESC">%s foi desinstalado</string>
     <string name="ignore_signature_summary">Ignora a verificação de assinatura ao instalar um app</string>
     <string name="ignore_signature">Ignorar verificação de assinatura</string>

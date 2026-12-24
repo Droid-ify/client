@@ -52,16 +52,23 @@ fun isShizukuAlive() = Shizuku.pingBinder()
 
 fun isShizukuGranted() = Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED
 
-suspend fun requestPermissionListener() = suspendCancellableCoroutine {
-    val listener = Shizuku.OnRequestPermissionResultListener { requestCode, grantResult ->
-        if (requestCode == SHIZUKU_PERMISSION_REQUEST_CODE) {
-            it.resume(grantResult == PackageManager.PERMISSION_GRANTED)
+suspend fun requestPermissionListener(): Boolean = suspendCancellableCoroutine { cont ->
+    val listener = object : Shizuku.OnRequestPermissionResultListener {
+        override fun onRequestPermissionResult(requestCode: Int, grantResult: Int) {
+            if (requestCode != SHIZUKU_PERMISSION_REQUEST_CODE) return
+            Shizuku.removeRequestPermissionResultListener(this)
+            cont.resume(grantResult == PackageManager.PERMISSION_GRANTED)
         }
     }
     Shizuku.addRequestPermissionResultListener(listener)
-    Shizuku.requestPermission(SHIZUKU_PERMISSION_REQUEST_CODE)
-    it.invokeOnCancellation {
+    cont.invokeOnCancellation {
         Shizuku.removeRequestPermissionResultListener(listener)
+    }
+    try {
+        Shizuku.requestPermission(SHIZUKU_PERMISSION_REQUEST_CODE)
+    } catch (e: Exception) {
+        Shizuku.removeRequestPermissionResultListener(listener)
+        throw e
     }
 }
 

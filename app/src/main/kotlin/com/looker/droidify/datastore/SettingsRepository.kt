@@ -7,11 +7,11 @@ import com.looker.droidify.datastore.model.LegacyInstallerComponent
 import com.looker.droidify.datastore.model.ProxyType
 import com.looker.droidify.datastore.model.SortOrder
 import com.looker.droidify.datastore.model.Theme
+import java.util.*
+import kotlin.time.Duration
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
-import java.util.*
-import kotlin.time.Duration
 
 interface SettingsRepository {
 
@@ -72,8 +72,6 @@ interface SettingsRepository {
     fun getEnabledRepoIds(): Flow<Set<Int>>
 
     suspend fun isRepoEnabled(repoId: Int): Boolean
-
-    suspend fun setDeleteApkOnInstall(enable: Boolean)
 
     suspend fun setDownloadStatisticsEnabled(enabled: Boolean)
 

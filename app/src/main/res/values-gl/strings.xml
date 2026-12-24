@@ -121,6 +121,7 @@
     <string name="details">Detalles</string>
     <string name="http_error_DESC">Resposta do servidor inválida: %s</string>
     <string name="installed">Instalado</string>
+    <string name="installed_FORMAT">Instalado %s</string>
     <string name="donate">Doar</string>
     <string name="edit_repository">Editar</string>
     <string name="file_format_error_DESC">Formato do ficheiro non válido.</string>
@@ -187,6 +188,7 @@
     <string name="force_clean_up">Forzar limpeza</string>
     <string name="enable_repo">Habilitar o repositorio</string>
     <string name="installing">Instalando</string>
+    <string name="installing_FORMAT">Instalando %s…</string>
     <string name="waiting_to_start_installation">Agardando para iniciar a instalación…</string>
     <string name="auto_update">Actualizar automaticamente as aplicacións</string>
     <string name="auto_update_apps">Instalar actualizacións automaticamente</string>
@@ -207,7 +209,6 @@
     <string name="socket_error_DESC">O servidor fallou ao proporcionar un novo paquete.</string>
     <string name="connection_error_DESC">Non se puido conectar ao servidor</string>
     <string name="shizuku_not_alive">Shizuku non se está executando</string>
-    <string name="installation_failed">Instalación fallada</string>
     <string name="uninstalled_application_DESC">%s foi desinstalado</string>
     <string name="open_shizuku">Abrir Shizuku</string>
     <string name="require_background_access">Require acceso en segundo plano</string>
@@ -229,7 +230,6 @@
     <string name="insufficient_storage_DESC">Non hai suficiente espazo libre no dispositivo para instalar esta aplicación. Intenta limpar algo de espazo</string>
     <string name="proxy_port_error_not_int">O ppruto do proxy só pode ser un enteiro</string>
     <string name="contains_nsfw">Contén contido para adultos</string>
-    <string name="uninstalled_application">Desinstalado</string>
     <string name="error_shizuku_not_installed">Shizuku ou Sui non instalado</string>
     <string name="home_screen_swiping">Escorregamento pola pantalla de inicio</string>
     <string name="repository_not_found">O seguinte repositorio non foi atopado</string>

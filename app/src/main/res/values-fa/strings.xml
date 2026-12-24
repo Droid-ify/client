@@ -105,6 +105,7 @@
     <string name="session_installer">نصاب نشست</string>
     <string name="shizuku_installer">نصاب شیزوکو یا Sui</string>
     <string name="installed">نصب‌شده</string>
+    <string name="installed_FORMAT">%s نصب شد</string>
     <string name="launch">اجرا</string>
     <string name="invalid_username_format">ساختار نادرست نام‌کاربری</string>
     <string name="license">لایسنس</string>
@@ -189,6 +190,7 @@
     <string name="force_clean_up_DESC">فایل های اضافی را پاک می کند</string>
     <string name="auto_update_apps">نصب خودکار به‌روزرسانی‌ها</string>
     <string name="installing">در حال نصب</string>
+    <string name="installing_FORMAT">در حال نصب %s…</string>
     <string name="waiting_to_start_installation">در انتظار شروع نصب…</string>
     <string name="export_repos_DESC">استخراج همه مخازن به یک پرونده</string>
     <string name="import_settings_DESC">وارد کردن تنظیمات و موارد دلخواه از فایل</string>
@@ -214,8 +216,6 @@
     <string name="special_credits">تشکر ویژه</string>
     <string name="require_background_access">غیرفعال کردن بهینه‌سازی باتری</string>
     <string name="require_background_access_DESC">غیرفعال کردن بهینه‌سازی باتری برای اجرای صحیح همگام سازی در پس‌زمینه لازم است</string>
-    <string name="installation_failed">نصب نشد</string>
-    <string name="uninstalled_application">حذف نصب شد</string>
     <string name="ignore_signature">تائید امضا را نادیده بگیر</string>
     <string name="uninstalled_application_DESC">%s پاک شده</string>
     <string name="ignore_signature_summary">هنگام نصب کاره تأیید امضا را نادیده بگیر</string>

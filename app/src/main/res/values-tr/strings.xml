@@ -61,6 +61,7 @@
     <string name="install">Kur</string>
     <string name="install_types">Kurulum</string>
     <string name="installed">Kurulu</string>
+    <string name="installed_FORMAT">%s kuruldu</string>
     <string name="integrity_check_error_DESC">Bütünlük kontrol edilemedi</string>
     <string name="invalid_address">Geçersiz adres</string>
     <string name="invalid_fingerprint_format">Geçersiz parmak izi biçimi</string>
@@ -187,6 +188,7 @@
     <string name="force_clean_up_DESC">Gereksiz dosyaları temizler</string>
     <string name="enable_repo">Depoyu etkinleştir</string>
     <string name="installing">Kuruluyor</string>
+    <string name="installing_FORMAT">%s kuruluyor…</string>
     <string name="waiting_to_start_installation">Kurulum sıraya alındı…</string>
     <string name="auto_update">Uygulamaları otomatik güncelle</string>
     <string name="auto_update_apps">Güncellemeleri otomatik yükle</string>
@@ -214,9 +216,7 @@
     <string name="has_tethered_network">Belirli bir ağ hizmetine bağlı</string>
     <string name="require_background_access">Batarya optimizasyonu\'nu devre dışı bırakın</string>
     <string name="require_background_access_DESC">Arka plan eşzamanlamasını düzgün bir şekilde çalıştırmak için batarya optimizasyonu\'nu devre dışı bırakılması gereklidir</string>
-    <string name="installation_failed">Kurulum başarısız</string>
     <string name="installation_failed_DESC">%s kurulamadı</string>
-    <string name="uninstalled_application">Kaldırıldı</string>
     <string name="uninstalled_application_DESC">%s kaldırıldı</string>
     <string name="ignore_signature">İmza kontrolünü atla</string>
     <string name="ignore_signature_summary">Uygulama yüklenirken imza doğrulamayı devre dışı bırak</string>
@@ -256,8 +256,6 @@
     <string name="requires_authentication">Doğrulama lazımmı?</string>
     <string name="force_sync_repositories">Depo senkronizasyonunu zorla</string>
     <string name="copy_error_details">Hata detaylarını kopyala</string>
-    <string name="delete_apk_on_install">Yüklendikten sonra APK\'yı sil</string>
-    <string name="delete_apk_on_install_summary">Kurulum başarılı olursa APK dosyalarını otomatik olarak sil</string>
     <string name="copied_to_clipboard">Kopyalandı</string>
     <string name="custom_buttons">Özel butonlar</string>
     <string name="custom_buttons_description">Uygulama detaylarına ekstra servislerin linkini ekleyin</string>

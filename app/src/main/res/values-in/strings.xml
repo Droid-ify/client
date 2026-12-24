@@ -48,6 +48,7 @@
     <string name="root_installer">Pemasang root</string>
     <string name="shizuku_installer">Pemasang Shizuku/Sui</string>
     <string name="installed">Terpasang</string>
+    <string name="installed_FORMAT">%s telah dipasang</string>
     <string name="integrity_check_error_DESC">Tidak bisa memeriksa integritas</string>
     <string name="invalid_address">Alamat tidak valid</string>
     <string name="invalid_fingerprint_format">Format sidik jari tidak valid</string>
@@ -184,6 +185,7 @@
     <string name="force_clean_up_DESC">Bersihkan file tidak penting</string>
     <string name="repository_unreachable">Repositori tidak terjangkau</string>
     <string name="installing">Memasang</string>
+    <string name="installing_FORMAT">Memasang %s…</string>
     <string name="waiting_to_start_installation">Instalasi dimasukkan ke antrean…</string>
     <string name="auto_update">Perbarui aplikasi secara otomatis</string>
     <string name="auto_update_apps">Instal pembaruan secara otomatis</string>
@@ -211,9 +213,7 @@
     <string name="has_tethered_network">Tergantung pada instansi layanan jaringan tertentu</string>
     <string name="require_background_access">Nonaktifkan optimasi baterai</string>
     <string name="require_background_access_DESC">Menonaktifkan optimasi baterai diperlukan agar sinkronisasi latar belakang berjalan dengan benar</string>
-    <string name="installation_failed">Pemasangan gagal</string>
     <string name="installation_failed_DESC">Gagal memasang %s</string>
-    <string name="uninstalled_application">Tercopot</string>
     <string name="uninstalled_application_DESC">%s telah dicopot</string>
     <string name="ignore_signature">Abaikan verifikasi tanda tangan</string>
     <string name="ignore_signature_summary">Abaikan verifikasi tanda tangan saat memasang aplikasi</string>
@@ -248,8 +248,6 @@
     <string name="by_client">Oleh Klien</string>
     <string name="monthly">Bulanan</string>
     <string name="title_activity_main_compose">MainComposeActivity</string>
-    <string name="delete_apk_on_install">Hapus APK saat instalasi</string>
-    <string name="delete_apk_on_install_summary">Otomatis menghapus file APK setelah penginstalan berhasil</string>
     <string name="requires_authentication">Membutuhkan autentikasi?</string>
     <string name="force_sync_repositories">Paksa sinkron repositori</string>
     <string name="copy_error_details">Salin detail error</string>
