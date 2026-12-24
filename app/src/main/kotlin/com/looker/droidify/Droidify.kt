@@ -48,7 +48,7 @@ import kotlin.time.Duration.Companion.INFINITE
 class Droidify : Application(), SingletonImageLoader.Factory, Configuration.Provider {
 
     private val parentJob = SupervisorJob()
-    private val appScope = CoroutineScope(Dispatchers.Default + parentJob)
+    private val appScope = CoroutineScope(Dispatchers.IO + parentJob)
 
     @Inject
     lateinit var settingsRepository: SettingsRepository
