@@ -37,6 +37,7 @@ import com.looker.droidify.utility.common.SdkCheck
 import com.looker.droidify.utility.common.deeplinkType
 import com.looker.droidify.utility.common.extension.homeAsUp
 import com.looker.droidify.utility.common.extension.inputManager
+import com.looker.droidify.utility.common.cache.Cache
 import com.looker.droidify.utility.common.getInstallPackageName
 import com.looker.droidify.utility.common.requestNotificationPermission
 import com.looker.droidify.utility.getParcelableArrayListCompat
@@ -274,7 +275,8 @@ class MainActivity : AppCompatActivity() {
                 val packageName = intent.getInstallPackageName
                 if (!packageName.isNullOrEmpty()) {
                     navigateProduct(packageName)
-                    val cacheFile = intent.getStringExtra(EXTRA_CACHE_FILE_NAME) ?: return
+                    val cacheFile = intent.getStringExtra(EXTRA_CACHE_FILE_NAME)
+                        ?.takeIf(Cache::isReleaseFileName) ?: return
                     val installItem = InstallItem(
                         packageName = packageName.toPackageName(),
                         appName = intent.getStringExtra(EXTRA_APP_NAME) ?: packageName,

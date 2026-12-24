@@ -62,6 +62,10 @@ object Cache {
         return File(ensureCacheDir(context, PARTIAL_DIR), cacheFileName)
     }
 
+    private val ReleaseFileName = Regex("[0-9a-fA-F]{64}\\.apk")
+
+    fun isReleaseFileName(name: String): Boolean = ReleaseFileName.matches(name)
+
     fun getReleaseFile(context: Context, cacheFileName: String): File {
         return File(ensureCacheDir(context, RELEASE_DIR), cacheFileName).apply {
             if (Build.VERSION.SDK_INT < Build.VERSION_CODES.N) {
