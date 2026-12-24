@@ -312,12 +312,12 @@ object Database {
             )
         }
 
-        fun put(repository: Repository, database: SQLiteDatabase = db): Repository {
+        fun put(repository: Repository, database: SQLiteDatabase = db): Long {
             val shouldReplace = repository.id >= 0L
             val newId = putWithoutNotification(repository, shouldReplace, database)
             val id = if (shouldReplace) repository.id else newId
             notifyChanged(Subject.Repositories, Subject.Repository(id), Subject.Products)
-            return if (newId != repository.id) repository.copy(id = newId) else repository
+            return id
         }
 
         fun removeDuplicates() {

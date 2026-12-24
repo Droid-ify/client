@@ -185,11 +185,9 @@ class SyncService : ConnectionService<SyncService.Binder>() {
             sync(ids, request, settings)
         }
 
-        fun sync(repository: Repository) {
+        fun sync(repoId: Long) {
             val settings = runBlocking { settingsRepository.getInitial() }
-            if (repository.enabled) {
-                sync(listOf(repository.id), SyncRequest.FORCE, settings)
-            }
+            sync(listOf(repoId), SyncRequest.FORCE, settings)
         }
 
         suspend fun updateAllApps() = withContext(Dispatchers.IO) {

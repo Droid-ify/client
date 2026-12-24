@@ -11,18 +11,16 @@ import com.looker.droidify.network.NetworkResponse
 import com.looker.droidify.network.header.authentication
 import com.looker.droidify.utility.common.extension.asStateFlow
 import dagger.hilt.android.lifecycle.HiltViewModel
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
 import java.net.URI
 import java.net.URISyntaxException
 import java.net.URL
 import java.net.URLDecoder
 import javax.inject.Inject
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
 
 @HiltViewModel
 class RepoEditViewModel @Inject constructor(
@@ -170,23 +168,22 @@ class RepoEditViewModel @Inject constructor(
         rawAddress: String,
         username: String?,
         password: String?,
-    ): String? = withContext(Dispatchers.IO) {
+    ): String? {
         val allAddresses = addressSuffixes.map { "$rawAddress/$it" } + rawAddress
-
-        allAddresses
+        return allAddresses
             .sortedBy { it.length }
-            .forEach { address ->
-                val response = downloader.headCall(
-                    url = "$address/index-v1.jar",
-                    headers = {
-                        if (username != null && password != null) {
-                            authentication(username, password)
-                        }
-                    },
-                )
-                if (response is NetworkResponse.Success) return@withContext address
+            .find { address ->
+                val response = downloader.headCall("$address/index-v1.jar") {
+                    if (username != null && password != null) {
+                        authentication(username, password)
+                    }
+                }
+                when (response) {
+                    is NetworkResponse.Success -> true
+                    is NetworkResponse.Error.Http -> false
+                    else -> return null
+                }
             }
-        null
     }
 
     private fun saveRepositoryToDatabase(

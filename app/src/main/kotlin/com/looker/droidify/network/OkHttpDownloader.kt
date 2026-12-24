@@ -8,7 +8,11 @@ import java.net.HttpURLConnection.HTTP_NOT_MODIFIED
 import java.net.SocketTimeoutException
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.InternalCoroutinesApi
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.job
 import kotlinx.coroutines.withContext
+import okhttp3.Call
 import okhttp3.Headers
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -27,10 +31,16 @@ internal class OkHttpDownloader(
         url: String,
         headers: Headers.Builder.() -> Unit,
     ): NetworkResponse = withContext(dispatcher) {
-        val headRequest = request(url, headers)
-            .head()
-            .build()
-        client.newCall(headRequest).execute().use { it.asNetworkResponse() }
+        try {
+            val request = request(url, headers).head().build()
+            client.newCall(request).executeCancellable { it.asNetworkResponse() }
+        } catch (e: IOException) {
+            e.asNetworkError()
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            NetworkResponse.Error.Unknown(e)
+        }
     }
 
     override suspend fun downloadToFile(
@@ -45,9 +55,11 @@ internal class OkHttpDownloader(
                 if (fileSize > 0) inRange(fileSize)
                 headers()
             }.build()
-            client.newCall(request).execute().use { response ->
+            client.newCall(request).executeCancellable { response ->
                 val networkResponse = response.asNetworkResponse()
-                if (networkResponse !is NetworkResponse.Success) return@use networkResponse
+                if (networkResponse !is NetworkResponse.Success) {
+                    return@executeCancellable networkResponse
+                }
 
                 target.appendingSink().buffer().use { sink ->
                     response.body.source().copyTo(
@@ -59,12 +71,8 @@ internal class OkHttpDownloader(
                 }
                 networkResponse
             }
-        } catch (e: SocketTimeoutException) {
-            NetworkResponse.Error.SocketTimeout(e)
-        } catch (e: ConnectException) {
-            NetworkResponse.Error.ConnectionTimeout(e)
         } catch (e: IOException) {
-            NetworkResponse.Error.IO(e)
+            e.asNetworkError()
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
@@ -90,13 +98,29 @@ internal class OkHttpDownloader(
             )
         }
     }
+}
 
-    private fun request(
-        url: String,
-        headers: Headers.Builder.() -> Unit,
-    ): Request.Builder = Request.Builder()
-        .url(url)
-        .headers(Headers.Builder().apply(headers).build())
+private fun request(
+    url: String,
+    headers: Headers.Builder.() -> Unit,
+): Request.Builder = Request.Builder()
+    .url(url)
+    .headers(Headers.Builder().apply(headers).build())
+
+@OptIn(InternalCoroutinesApi::class)
+private suspend inline fun <T> Call.executeCancellable(block: (Response) -> T): T {
+    val handle = currentCoroutineContext().job.invokeOnCompletion(onCancelling = true) { cancel() }
+    try {
+        return execute().use(block)
+    } finally {
+        handle.dispose()
+    }
+}
+
+private fun IOException.asNetworkError(): NetworkResponse.Error = when (this) {
+    is SocketTimeoutException -> NetworkResponse.Error.SocketTimeout(this)
+    is ConnectException -> NetworkResponse.Error.ConnectionTimeout(this)
+    else -> NetworkResponse.Error.IO(this)
 }
 
 private fun Response.asNetworkResponse(): NetworkResponse =

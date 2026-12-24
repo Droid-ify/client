@@ -399,23 +399,25 @@ class EditRepositoryFragment() : ScreenFragment() {
                         checkAddress(address, authentication)
                     } catch (e: Exception) {
                         e.exceptCancellation()
-                        failedAddressCheck()
                         null
+                    } finally {
+                        checkInProgress = false
+                    }
+                    if (resultAddress == null) {
+                        failedAddressCheck()
+                        return@launch
                     }
                     val allow = resultAddress == address || run {
-                        if (resultAddress == null) return@run false
                         binding.address.setText(resultAddress)
                         invalidateAddress(resultAddress)
                         !addressError
                     }
-                    if (allow && resultAddress != null) {
+                    if (allow) {
                         onSaveRepositoryProceedInvalidate(
                             resultAddress,
                             fingerprint,
                             authentication,
                         )
-                    } else {
-                        invalidateState()
                     }
                     invalidateState()
                 }
@@ -434,14 +436,17 @@ class EditRepositoryFragment() : ScreenFragment() {
         val allAddresses = addressSuffixes.map { "$rawAddress/$it" } + rawAddress
         allAddresses
             .sortedBy { it.length }
-            .forEach { address ->
+            .find { address ->
                 val response = downloader.headCall(
                     url = "$address/index-v1.jar",
                     headers = { authentication(authentication) },
                 )
-                if (response is NetworkResponse.Success) return@coroutineScope address
+                when (response) {
+                    is NetworkResponse.Success -> true
+                    is NetworkResponse.Error.Http -> false
+                    else -> return@coroutineScope null
+                }
             }
-        null
     }
 
     private fun onSaveRepositoryProceedInvalidate(
@@ -450,24 +455,25 @@ class EditRepositoryFragment() : ScreenFragment() {
         authentication: String,
     ) {
         val binder = syncConnection.binder
-        if (binder != null) {
-            val repositoryId = repoId
-            if (repositoryId != null && binder.isCurrentlySyncing(repositoryId)) {
-                MessageDialog(Message.CantEditSyncing).show(childFragmentManager)
-                invalidateState()
-            } else {
-                val repository = repositoryId?.let(Database.RepositoryAdapter::get)
-                    ?.edit(address, fingerprint, authentication)
-                    ?: Repository.newRepository(address, fingerprint, authentication)
-                val changedRepository = Database.RepositoryAdapter.put(repository)
-                if (repositoryId == null && changedRepository.enabled) {
-                    binder.sync(changedRepository)
-                }
-                mainActivity.onBackPressedDispatcher.onBackPressed()
-            }
-        } else {
+        if (binder == null) {
             invalidateState()
+            return
         }
+
+        val repositoryId = repoId
+        if (repositoryId != null && binder.isCurrentlySyncing(repositoryId)) {
+            MessageDialog(Message.CantEditSyncing).show(childFragmentManager)
+            invalidateState()
+            return
+        }
+        val repository = repositoryId?.let(Database.RepositoryAdapter::get)
+            ?.edit(address, fingerprint, authentication)
+            ?: Repository.newRepository(address, fingerprint, authentication)
+
+        val newId = Database.RepositoryAdapter.put(repository)
+        if (repositoryId == null && repository.enabled) binder.sync(newId)
+
+        mainActivity.onBackPressedDispatcher.onBackPressed()
     }
 
     private fun failedAddressCheck() {
