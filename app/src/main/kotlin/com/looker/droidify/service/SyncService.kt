@@ -547,7 +547,7 @@ class SyncService : ConnectionService<SyncService.Binder>() {
         repository: Repository,
         isIndexModified: Boolean,
         settings: Settings,
-    ): CoroutinesJob = launch(Dispatchers.Default) {
+    ) = launch(Dispatchers.IO) {
         var isNewlyModified = isIndexModified
         try {
             val response = RepositoryUpdater.update(
