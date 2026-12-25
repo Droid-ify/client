@@ -7,6 +7,9 @@ import com.looker.droidify.datastore.model.LegacyInstallerComponent
 import com.looker.droidify.datastore.model.ProxyPreference
 import com.looker.droidify.datastore.model.SortOrder
 import com.looker.droidify.datastore.model.Theme
+import kotlinx.serialization.json.okio.decodeFromBufferedSource
+import okio.buffer
+import okio.source
 import java.io.IOException
 import java.io.InputStream
 import java.io.OutputStream
@@ -18,7 +21,6 @@ import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.decodeFromStream
 import kotlinx.serialization.json.encodeToStream
 
 @Serializable
@@ -61,7 +63,7 @@ object SettingsSerializer : Serializer<Settings> {
 
     override suspend fun readFrom(input: InputStream): Settings {
         return try {
-            json.decodeFromStream(input)
+            json.decodeFromBufferedSource(input.source().buffer())
         } catch (e: SerializationException) {
             e.printStackTrace()
             defaultValue

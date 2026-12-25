@@ -15,7 +15,9 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.ExperimentalSerializationApi
-import kotlinx.serialization.json.decodeFromStream
+import kotlinx.serialization.json.okio.decodeFromBufferedSource
+import okio.buffer
+import okio.source
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -47,7 +49,9 @@ class IndexDaoTest {
     fun setUp() {
         hiltRule.inject()
         dispatcher = StandardTestDispatcher()
-        index = JsonParser.decodeFromStream<IndexV2>(assets("izzy_index_v2.json"))
+        index = JsonParser.decodeFromBufferedSource<IndexV2>(
+            assets("izzy_index_v2.json").source().buffer(),
+        )
     }
 
     @Test

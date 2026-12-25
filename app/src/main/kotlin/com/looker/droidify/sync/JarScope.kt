@@ -7,7 +7,9 @@ import com.looker.droidify.sync.v2.model.Entry
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.ExperimentalSerializationApi
-import kotlinx.serialization.json.decodeFromStream
+import kotlinx.serialization.json.okio.decodeFromBufferedSource
+import okio.buffer
+import okio.source
 import java.io.File
 import java.util.jar.JarEntry
 import java.util.jar.JarFile
@@ -42,7 +44,7 @@ inline fun <reified T> File.toJarScope(): JarScope<T> = object : JarScope<T> {
     override suspend fun json(): T = withContext(Dispatchers.IO) {
         try {
             jarFile.getInputStream(entry).use { stream ->
-                JsonParser.decodeFromStream(stream)
+                JsonParser.decodeFromBufferedSource(stream.source().buffer())
             }
         } finally {
             if (!isFingerprintSet) {

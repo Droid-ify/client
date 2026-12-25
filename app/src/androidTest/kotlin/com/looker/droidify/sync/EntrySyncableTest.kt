@@ -13,6 +13,9 @@ import com.looker.droidify.sync.v2.EntrySyncable
 import com.looker.droidify.sync.v2.model.Entry
 import com.looker.droidify.sync.v2.model.IndexV2
 import com.looker.droidify.utility.common.cache.Cache
+import kotlinx.serialization.json.okio.decodeFromBufferedSource
+import okio.buffer
+import okio.source
 import kotlin.system.measureTimeMillis
 import kotlin.test.assertContentEquals
 import kotlin.test.assertEquals
@@ -21,7 +24,6 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.ExperimentalSerializationApi
-import kotlinx.serialization.json.decodeFromStream
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -61,7 +63,9 @@ class EntrySyncableTest {
         context = InstrumentationRegistry.getInstrumentation().targetContext
         dispatcher = StandardTestDispatcher()
         syncable = EntrySyncable(context, FakeDownloader, dispatcher)
-        newIndex = JsonParser.decodeFromStream<IndexV2>(assets("izzy_index_v2_updated.json"))
+        newIndex = JsonParser.decodeFromBufferedSource<IndexV2>(
+            assets("izzy_index_v2_updated.json").source().buffer(),
+        )
         repo = Izzy
     }
 

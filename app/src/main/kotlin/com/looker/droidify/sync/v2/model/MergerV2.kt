@@ -7,10 +7,12 @@ import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
-import kotlinx.serialization.json.decodeFromStream
 import kotlinx.serialization.json.encodeToStream
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.longOrNull
+import kotlinx.serialization.json.okio.decodeFromBufferedSource
+import okio.buffer
+import okio.source
 import java.io.File
 import java.io.InputStream
 
@@ -25,7 +27,7 @@ class IndexV2Merger(private val baseFile: File) : AutoCloseable {
         explicitNulls = true
     }
 
-    fun getCurrentIndex(): IndexV2? = json.decodeFromStream(baseFile.inputStream())
+    fun getCurrentIndex(): IndexV2? = json.decodeFromBufferedSource(baseFile.source().buffer())
 
     fun processDiff(
         diffStream: InputStream,
@@ -39,7 +41,7 @@ class IndexV2Merger(private val baseFile: File) : AutoCloseable {
                 // Save the merged result
                 tempFile.copyTo(baseFile, overwrite = true)
                 tempFile.inputStream().use { inputStream ->
-                    val mergedElement = json.decodeFromStream<JsonElement>(inputStream)
+                    val mergedElement = json.decodeFromBufferedSource<JsonElement>(inputStream.source().buffer())
                     val timestamp = getTimestamp(mergedElement)
                     baseFile.setLastModified(timestamp)
                 }
@@ -54,14 +56,14 @@ class IndexV2Merger(private val baseFile: File) : AutoCloseable {
 
     private fun merge(baseFile: File, diffStream: InputStream, outputFile: File): Boolean {
         val baseElement =
-            runCatching { baseFile.inputStream().use { json.decodeFromStream<JsonElement>(it) } }
+            runCatching { baseFile.inputStream().use { json.decodeFromBufferedSource<JsonElement>(it.source().buffer()) } }
                 .fold(
                     onSuccess = { it },
                     onFailure = {
                         throw Exception(it.message.orEmpty(), it)
                     },
                 )
-        val diffElement = runCatching { json.decodeFromStream<JsonElement>(diffStream) }
+        val diffElement = runCatching { json.decodeFromBufferedSource<JsonElement>(diffStream.source().buffer()) }
             .fold(
                 onSuccess = { it },
                 onFailure = {

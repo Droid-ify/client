@@ -12,8 +12,10 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.decodeFromStream
 import kotlinx.serialization.json.encodeToStream
+import kotlinx.serialization.json.okio.decodeFromBufferedSource
+import okio.buffer
+import okio.source
 import java.io.IOException
 
 @OptIn(ExperimentalSerializationApi::class)
@@ -44,7 +46,7 @@ class SettingsExporter(
         try {
             context.contentResolver.openInputStream(target).use {
                 checkNotNull(it) { "Null input stream for import file" }
-                json.decodeFromStream(it)
+                json.decodeFromBufferedSource(it.source().buffer())
             }
         } catch (e: SerializationException) {
             e.printStackTrace()
