@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_failed">การดำเนินการล้มเหลว</string>
+    <string name="add_repository">เพิ่มคลัง</string>
+    <string name="address">ที่อยู่</string>
+    <string name="all_applications">แอปทั้งหมด</string>
+    <string name="all_applications_up_to_date">แอปทั้งหมดของคุณได้รับการอัปเดตแล้ว</string>
+    <string name="already_exists">มีอยู่แล้ว</string>
+    <string name="application">แอป</string>
+    <string name="application_not_found">ไม่พบแอป</string>
+    <string name="auto_update">อัปเดตแอปอัตโนมัติ</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="cannot_open_link">ไม่สามารถเปิดลิงก์ได้</string>
+    <string name="checking_repository">กำลังตรวจสอบคลัง…</string>
+    <string name="credits">เครดิต</string>
+    <string name="dark">มืด</string>
+    <plurals name="days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d วัน</item>
+    </plurals>
+    <string name="favourites">รายการโปรด</string>
+</resources>

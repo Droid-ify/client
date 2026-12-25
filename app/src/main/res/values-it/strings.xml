@@ -61,7 +61,6 @@
     <string name="install">Installa</string>
     <string name="install_types">Installazione</string>
     <string name="installed">Installato</string>
-    <string name="installed_FORMAT">Installato %s</string>
     <string name="integrity_check_error_DESC">Impossibile verificare l’integrità</string>
     <string name="invalid_address">Indirizzo non valido</string>
     <string name="invalid_fingerprint_format">Fingerprint in un formato non valido</string>
@@ -158,7 +157,7 @@
     <string name="version">Versione</string>
     <string name="version_FORMAT">Versione %s</string>
     <string name="versions">Versioni</string>
-    <string name="waiting_to_start_download">In attesa dell’inizio dello scaricamento…</string>
+    <string name="waiting_to_start_download">Scaricamento accodato…</string>
     <string name="whats_new">Novità</string>
     <string name="website">Sito web del progetto</string>
     <string name="prefs_language_title">Lingua</string>
@@ -191,8 +190,7 @@
     <string name="force_clean_up">Pulizia forzata</string>
     <string name="enable_repo">Abilita repository</string>
     <string name="installing">Installazione</string>
-    <string name="installing_FORMAT">Installazione di %s in corso…</string>
-    <string name="waiting_to_start_installation">In attesa di avviare l’installazione…</string>
+    <string name="waiting_to_start_installation">Installazione accodata…</string>
     <string name="auto_update">Aggiornamento automatico delle app</string>
     <string name="auto_update_apps">Installa automaticamente gli aggiornamenti</string>
     <string name="has_non_free_components">Ha componenti non liberi</string>
@@ -240,6 +238,8 @@
     <string name="download_stats_from_izzy">Fonte: IzzyOnDroid</string>
     <string name="monthly">Mensile</string>
     <string name="legacyInstallerComponent">Componente dell’installatore legacy</string>
+    <string name="delete_apk_on_install">Elimina APK all’installazione</string>
+    <string name="delete_apk_on_install_summary">Elimina automaticamente i file APK dopo un’installazione con successo</string>
     <string name="shizuku_legacy_installer">Installatore Shizuku/Sui legacy</string>
     <string name="requires_authentication">Richiede autenticazione?</string>
     <string name="repository_not_synced_or_enabled">Il repository non è attivato né sincronizzato</string>
@@ -276,6 +276,8 @@
     <string name="custom_buttons_export">Esporta bottoni</string>
     <string name="custom_buttons_import">Importa bottoni</string>
     <string name="custom_buttons_imported">Bottoni personalizzati importati</string>
-    <string name="delete_apk_on_install">Elimina APK all’installazione</string>
-    <string name="delete_apk_on_install_summary">Elimina automaticamente i file APK dopo un’installazione con successo</string>
+    <string name="proxy_restart_required">Riavvio necessario per applicare le modifiche.</string>
+    <string name="tap_to_resume_updates">Apri l\'app per riprendere gli aggiornamenti</string>
+    <string name="installed_FORMAT">Installato %s</string>
+    <string name="installing_FORMAT">Installazione di %s in corso…</string>
 </resources>
