@@ -1,0 +1,17 @@
+Hate tevlîkirin:
+
+- Ji bo bişkokên kesane piştgiriya girêdana koda çavkaniyê
+
+Hate çareserkirin:
+
+- Herikîna bîrê li dîmendera malê
+- Xebatkara ji arşîvê derxistinê nagire
+- Sêwirana dîmendergirtinê ji bo RTL bi çewtî zivirî
+
+Hate guhertin:
+
+- Pêşveçûnên UX yên bişkoka kesane
+- Dara şemitandinê cihê FAB'a bi-jor-ve-şemitandinê digire
+- Guhertinên wergerê
+
+Tomara guhertinan a tevahî: https://github.com/Droid-ify/client/releases/tag/v0.7.7

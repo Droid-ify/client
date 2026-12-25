@@ -1,0 +1,7 @@
+修正：
+- 匯入後嘅存庫狀態
+- 二維碼掃得起
+- Root 安裝工具刪除 APK
+- Material You 色水
+
+完整變動表參見：https://github.com/Droid-ify/client/releases/tag/v0.7.8

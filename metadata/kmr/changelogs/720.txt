@@ -1,0 +1,14 @@
+Hate tevlîkirin:
+
+- [ŞIKESTIN] Têketinên RB bi korane hilbijêre: https://github.com/Droid-ify/client/issues/1354
+- Pêşeka hilpekîn a RB ya çêtir
+
+Çareserî:
+
+- Shizuku mafê xwe winda dike
+- Rajeya paşrûyê piştî bidawîbûna demê têk diçe
+- Guhêrbara paşguhkirina vê guhertoyê wekî ku tê payîn naxebite
+- Di RTL de şemitandin û arasteya xuyabûna dîmendergirtinan
+- Çareseriyên UI û têkçûn
+
+Tomara guhertinan a tevahî: https://github.com/Droid-ify/client/releases/tag/v0.7.2

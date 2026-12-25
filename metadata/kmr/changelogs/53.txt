@@ -1,0 +1,5 @@
+- Shizuku beriya Android 11 nehatiye têkbirin
+- Îkonên gelek sepanan çareser bike
+- Hinek guhertinên UI ji bo rûpela embarê
+- Tevgereke sosret a ku ji ber guhêrbarê Material You çêdibe çareser bike
+- Li tomara guhertinan a kevn binêre li - https://github.com/Iamlooker/Droid-ify/releases/tag/v0.5.2

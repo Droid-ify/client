@@ -1,0 +1,15 @@
+Hate tevlîkirin:
+
+- Ji bo tevlîkirina embarê Koda QR bixwîne
+- Îkonên embarê nîşan bide
+
+Hate çareserkirin:
+
+- Pakirin nayê plankirin
+
+Hate guhertin:
+
+- Pêşveçûnên UI yên rûpela lîsteya embaran
+- Guhertinên wergerê
+
+Tomara guhertinan a tevahî: https://github.com/Droid-ify/client/releases/tag/v0.7.6

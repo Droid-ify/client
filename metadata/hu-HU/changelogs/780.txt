@@ -1,0 +1,7 @@
+Javítva:
+- Importálás utáni tárolóállapot
+- A QR-kódolvasó működése
+- A root telepítő által okozott APK-törlés
+- Material You témázás
+
+Teljes változáslista: https://github.com/Droid-ify/client/releases/tag/v0.7.8

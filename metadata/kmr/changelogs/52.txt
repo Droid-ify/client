@@ -1,0 +1,34 @@
+## Guhertinên UI
+- Tevlî bike: Piştgiriya Material You
+- Tevlî bike: Piştgiriya Edge-to-Edge (Android 11+)
+- Tevlî bike: Snackbar ku navnîşan nederbasdar be
+- Tevlî bike: Snackbar ji bo nîşandana girêdana înternetê
+- Tevlî bike: Nîşander ji bo sepanên sazkirî
+- Tevlî bike: Lîsteya bijareyan [Di menuyê de]
+- Tevlî bike: Kontrolên benda sepanê
+- Tevlî bike: Îkona nû ya şaşetiyê
+- Pêş ve bibe: Rûpela `Hûrgiliyên embarê`
+- Pêş ve bibe: Rûpela `Lîsteya embaran`
+- Çareserî: Guhertina rûkarê
+- Çareserî: Benda sepanê naşemite
+- Çareserî: Rengê benda tevgerê
+
+## Core
+- Tevlî bike: Lîsteya bijareyan di pêşekê de
+- Tevlî bike: Vebijêrka pakirinê `Tu car`
+- Tevlî bike: Embara Session û FluffyChat
+- Rake: Hinek embarên mirî
+- Rake: Piştgiriya `index.xml` a kevn (Ji bo mebestên ewlehiyê)
+- Çareserî: Gelek şaşetiyên sazkerê
+- Çareserî: Sepan di Android TV de xuya nake
+- Çareserî: Têkçûneke rastehatî ya pir acizker
+- Çareserî: Sazkerê Shizuku û Root
+
+## Ên din
+- Îkona agahdariya sazkirinê ya çêtir
+- Li îkona sepanê bitikîne da ku navê pêşvebir û pakêtê biguhêrînî
+- Ji bo bikarhênerên yekem ên MiUi sazkerê kevn bi kar bîne
+- Shizuku piştgiriya beriya Android 11 avêt
+- Çareserî: Gotûbêja sazkirinê dema li agahdariyê tê tikandin xuya nake
+- Çareserî: Têkçûna li ser navnîşana embara xerab
+- Çareserî: Di rûpela sazkariyan de bişkoka vegere tune ye
