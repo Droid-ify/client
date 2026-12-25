@@ -57,22 +57,28 @@ sed -i "s/versionName = \"[^\"]*\"/versionName = \"$version_name\"/" "$kotlin_fi
 if [ -f "$changelog_file" ]; then
 	echo "Changelog already exists, keeping it as is: $changelog_file"
 else
-  {
-    echo "Added:"
-    echo "Fixed:"
-    echo "Changed:"
-    echo "Full changelog: https://github.com/Droid-ify/client/releases/tag/$git_tag"
-    echo "---"
-    git log "$(git describe --tags --abbrev=0)"..HEAD --format="%s: %an" | sed "s/: LooKeR//"
-  } >>"$changelog_file"
+	{
+		echo "Added:"
+		echo "Fixed:"
+		echo "Changed:"
+		echo "Full changelog: https://github.com/Droid-ify/client/releases/tag/$git_tag"
+		echo "---"
+		git log "$(git describe --tags --abbrev=0)"..HEAD --format="%s: %an" | sed "s/: LooKeR//"
+	} >>"$changelog_file"
 fi
 
 $EDITOR "$changelog_file"
 
+changelog_size=$(wc -c <"$changelog_file")
+if [[ $changelog_size -gt 500 ]]; then
+	echo "Changelog is $changelog_size bytes, max is 500: $changelog_file"
+	exit 1
+fi
+
 read -p "Create a Git tag: $git_tag? (y/n): " -r
 if [[ $REPLY =~ ^[Yy]$ ]]; then
-  commit_message="Release $version_name"
-  commit_description=$(cat "$changelog_file")
+	commit_message="Release $version_name"
+	commit_description=$(cat "$changelog_file")
 	git add "$kotlin_file" "$changelog_file"
 	git commit -m "$commit_message" -m "$commit_description"
 	git tag -a "$git_tag" -m "$commit_message" -m "$commit_description"
