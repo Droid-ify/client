@@ -24,6 +24,7 @@ import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.filter
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runInterruptible
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.security.CodeSigner
@@ -142,16 +143,18 @@ object RepositoryUpdater {
                     Result.Success(false)
                 } else {
                     try {
-                        val isFileParsedSuccessfully = processFile(
-                            context = context,
-                            repository = repository,
-                            indexType = indexType,
-                            unstable = unstable,
-                            file = request.data.file,
-                            lastModified = request.data.lastModified,
-                            entityTag = request.data.entityTag,
-                            callback = callback,
-                        )
+                        val isFileParsedSuccessfully = runInterruptible {
+                            processFile(
+                                context = context,
+                                repository = repository,
+                                indexType = indexType,
+                                unstable = unstable,
+                                file = request.data.file,
+                                lastModified = request.data.lastModified,
+                                entityTag = request.data.entityTag,
+                                callback = callback,
+                            )
+                        }
                         Result.Success(isFileParsedSuccessfully)
                     } catch (e: UpdateException) {
                         Result.Error(e)
