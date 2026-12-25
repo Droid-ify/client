@@ -276,4 +276,6 @@
     <string name="custom_buttons_export">Izvezi gumbove</string>
     <string name="custom_buttons_import">Uvezi gumbove</string>
     <string name="custom_buttons_imported">Prilagođeni gumbi su uvezeni</string>
+    <string name="delete_apk_on_install">Izbriši APK nakon instaliranja</string>
+    <string name="delete_apk_on_install_summary">Automatski izbriši APK datoteke nakon uspješnog instaliranja</string>
 </resources>

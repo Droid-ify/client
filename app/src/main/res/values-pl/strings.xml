@@ -279,4 +279,6 @@
     <string name="custom_buttons">Niestandardowe przyciski</string>
     <string name="custom_buttons_description">Dodaj szybkie linki do usług zewnętrznych w szczegółach aplikacji</string>
     <string name="custom_buttons_section">Linki dotyczące szczegółów aplikacji</string>
+    <string name="delete_apk_on_install">Usuń plik APK po zainstalowaniu</string>
+    <string name="delete_apk_on_install_summary">Automatycznie usuwa pliki APK po udanej instalacji</string>
 </resources>

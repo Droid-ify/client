@@ -282,4 +282,6 @@
     <string name="custom_buttons_export">Εξαγωγή κουμπιών</string>
     <string name="custom_buttons_import">Εισαγωγή κουμπιών</string>
     <string name="custom_buttons_imported">Προσαρμοσμένα κουμπιά εισήχθησαν</string>
+    <string name="delete_apk_on_install">Διαγραφή APK μετά την εγκατάσταση</string>
+    <string name="delete_apk_on_install_summary">Διαγράψτε αυτόματα αρχεία APK μετά από επιτυχή εγκατάσταση</string>
 </resources>

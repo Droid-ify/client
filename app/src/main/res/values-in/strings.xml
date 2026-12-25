@@ -280,4 +280,6 @@
     <string name="download_statistics_summary">Ambil dan tampilkan jumlah unduhan bulanan dari IzzyOnDroid. Menonaktifkan fitur ini akan menghapus statistik unduhan yang ada.</string>
     <string name="reproducibility_logs">Log Reproduksibilitas</string>
     <string name="reproducibility_logs_summary">Ambil dan tampilkan log verifikasi build yang dapat direproduksi dari IzzyOnDroid. Menonaktifkan fitur ini akan menghapus log reproduksibilitas yang ada.</string>
+    <string name="delete_apk_on_install">Hapus APK saat instalasi</string>
+    <string name="delete_apk_on_install_summary">Otomatis menghapus file APK setelah penginstalan berhasil</string>
 </resources>

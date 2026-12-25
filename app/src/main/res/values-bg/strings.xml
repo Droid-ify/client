@@ -286,4 +286,6 @@
     <string name="scan_qr_code">Сканиране на QR код</string>
     <string name="qr_camera_permission_required">За сканиране на QR кодове се изисква разрешение за достъп до камерата</string>
     <string name="qr_scan_failed">Неуспешно сканиране на QR кода</string>
+    <string name="delete_apk_on_install">Изтриване на APK при инсталиране</string>
+    <string name="delete_apk_on_install_summary">Автоматично изтриване на APK файлове след успешна инсталация</string>
 </resources>

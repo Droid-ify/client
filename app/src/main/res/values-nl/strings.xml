@@ -246,4 +246,6 @@
     <string name="copy_error_details">Kopieer details van fout</string>
     <string name="copied_to_clipboard">Gekopieerd</string>
     <string name="tap_to_resume_updates">Open de app om de updates te hervatten</string>
+    <string name="delete_apk_on_install">Verwijder APK na installatie</string>
+    <string name="delete_apk_on_install_summary">Verwijder APK-bestanden automatische na succesvolle installatie</string>
 </resources>

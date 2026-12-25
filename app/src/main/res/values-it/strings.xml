@@ -276,4 +276,6 @@
     <string name="custom_buttons_export">Esporta bottoni</string>
     <string name="custom_buttons_import">Importa bottoni</string>
     <string name="custom_buttons_imported">Bottoni personalizzati importati</string>
+    <string name="delete_apk_on_install">Elimina APK all’installazione</string>
+    <string name="delete_apk_on_install_summary">Elimina automaticamente i file APK dopo un’installazione con successo</string>
 </resources>

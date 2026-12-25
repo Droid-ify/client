@@ -184,6 +184,12 @@ class SettingsViewModel @Inject constructor(
         }
     }
 
+    fun setDeleteApkOnInstall(enabled: Boolean) {
+        viewModelScope.launch {
+            settingsRepository.setDeleteApkOnInstall(enabled)
+        }
+    }
+
     fun setDownloadStatisticsEnabled(enabled: Boolean) {
         viewModelScope.launch {
             settingsRepository.setDownloadStatisticsEnabled(enabled)

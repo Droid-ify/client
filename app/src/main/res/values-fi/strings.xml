@@ -270,4 +270,6 @@
     <string name="rb_info">Jos build on uudelleenluotava, se tarkoittaa, että kyseisen apk:n build on kyseisestä lähteestä</string>
     <string name="custom_buttons_section">Sovelluksen lisätietojen linkit</string>
     <string name="custom_button_label">Merkki</string>
+    <string name="delete_apk_on_install">Poista APK asennuksessa</string>
+    <string name="delete_apk_on_install_summary">Poista automaattisesti APK-tiedostot onnistuneen asennuksen jälkeen</string>
 </resources>

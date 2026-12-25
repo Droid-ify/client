@@ -272,4 +272,6 @@
     <string name="custom_button_icon">Ikoon</string>
     <string name="custom_button_templates">Mallid</string>
     <string name="custom_button_delete_confirmation">Kas kustutada nupp \"%1$s\"?</string>
+    <string name="delete_apk_on_install">Kustuta APK installimisel</string>
+    <string name="delete_apk_on_install_summary">Kustuta APK failid pärast edukat paigaldamist</string>
 </resources>

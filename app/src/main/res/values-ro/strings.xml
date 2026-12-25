@@ -289,4 +289,6 @@
     <string name="scan_qr_code">Scanează codul QR</string>
     <string name="qr_camera_permission_required">Este necesară permisiunea camerei pentru scanarea codurilor QR</string>
     <string name="qr_scan_failed">Scanarea codului QR a eșuat</string>
+    <string name="delete_apk_on_install">Șterge APK-urile la instalare</string>
+    <string name="delete_apk_on_install_summary">Șterge automat fișierele APK după instalări reușite</string>
 </resources>

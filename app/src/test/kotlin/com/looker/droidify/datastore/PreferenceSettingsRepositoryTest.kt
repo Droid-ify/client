@@ -127,4 +127,15 @@ class PreferenceSettingsRepositoryTest {
         val settings = repository.getInitial()
         assertFalse(settings.homeScreenSwiping)
     }
+
+    @Test
+    fun `deleteApkOnInstall is enabled by default`() = runTest {
+        assertTrue(repository.getInitial().deleteApkOnInstall)
+    }
+
+    @Test
+    fun `setDeleteApkOnInstall updates setting`() = runTest {
+        repository.setDeleteApkOnInstall(false)
+        assertFalse(repository.getInitial().deleteApkOnInstall)
+    }
 }

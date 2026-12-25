@@ -5,9 +5,11 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import com.looker.droidify.database.Database
+import com.looker.droidify.datastore.Settings
 import com.looker.droidify.datastore.SettingsRepository
 import com.looker.droidify.di.ApplicationScope
 import com.looker.droidify.di.IoDispatcher
+import com.looker.droidify.model.InstalledItem
 import com.looker.droidify.utility.common.Constants
 import com.looker.droidify.utility.common.cache.Cache
 import com.looker.droidify.utility.common.extension.getPackageInfoCompat
@@ -61,33 +63,40 @@ class InstalledAppReceiver(
         intent: Intent,
         packageName: String,
     ) {
+        val current = settings.getInitial()
         if (action == Intent.ACTION_PACKAGE_REMOVED) {
             if (!intent.getBooleanExtra(Intent.EXTRA_REPLACING, false)) { // AKA updating
                 Database.InstalledAdapter.delete(packageName)
-                refreshNotification(context)
+                refreshNotification(context, current)
             }
         } else if (action == Intent.ACTION_PACKAGE_ADDED) {
             val packageInfo = packageManager.getPackageInfoCompat(packageName) ?: return
             val installed = packageInfo.toInstalledItem()
             Database.InstalledAdapter.put(installed)
 
-            // Delete apk on install, always
-            Database.ProductAdapter.get(packageName, null)
-                .flatMap { it.releases }
-                .filter { it.versionCode == installed.versionCode }
-                .forEach { Cache.getReleaseFile(context, it.cacheFileName).delete() }
-
-            refreshNotification(context)
+            if (current.deleteApkOnInstall) deleteApkIfEnabled(context, installed)
+            refreshNotification(context, current)
         }
     }
 
-    private suspend fun refreshNotification(context: Context) {
+    private fun deleteApkIfEnabled(
+        context: Context,
+        installed: InstalledItem,
+    ) {
+        Database.ProductAdapter.get(installed.packageName, null)
+            .flatMap { it.releases }
+            .filter { it.versionCode == installed.versionCode }
+            .forEach { Cache.getReleaseFile(context, it.cacheFileName).delete() }
+    }
+
+    private suspend fun refreshNotification(context: Context, current: Settings) {
         val nm = context.notificationManager ?: return
-        val hasUpdateNotifications = nm.activeNotifications.any { it.id == Constants.NOTIFICATION_ID_UPDATES }
+        val hasUpdateNotifications = nm.activeNotifications.any {
+            it.id == Constants.NOTIFICATION_ID_UPDATES
+        }
         if (!hasUpdateNotifications) return
-        val settings = settings.getInitial()
-        val updates = Database.ProductAdapter.getUpdates(settings.ignoreSignature)
-        if (!settings.notifyUpdate || updates.isEmpty()) {
+        val updates = Database.ProductAdapter.getUpdates(current.ignoreSignature)
+        if (!current.notifyUpdate || updates.isEmpty()) {
             nm.cancel(Constants.NOTIFICATION_ID_UPDATES)
         } else {
             nm.notify(

@@ -292,4 +292,6 @@
     <string name="scan_qr_code">Naskenovat QR kód</string>
     <string name="qr_camera_permission_required">Pro skenování QR kódů je vyžadováno oprávnění k fotoaparátu</string>
     <string name="qr_scan_failed">Nepodařilo se naskenovat QR kód</string>
+    <string name="delete_apk_on_install">Smazat APK po instalaci</string>
+    <string name="delete_apk_on_install_summary">Automaticky smazat soubory APK po úspěšné instalaci</string>
 </resources>

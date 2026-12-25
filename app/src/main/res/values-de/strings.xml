@@ -286,4 +286,6 @@
     <string name="scan_qr_code">QR-Code scannen</string>
     <string name="qr_camera_permission_required">Für das Scannen von QR-Codes ist die Kameraberechtigung erforderlich</string>
     <string name="qr_scan_failed">QR-Code konnte nicht gescannt werden</string>
+    <string name="delete_apk_on_install_summary">APK-Dateien nach erfolgreicher Installation automatisch löschen</string>
+    <string name="delete_apk_on_install">APK bei der Installation löschen</string>
 </resources>

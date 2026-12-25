@@ -283,4 +283,6 @@
     <string name="scan_qr_code">显示二维码</string>
     <string name="qr_camera_permission_required">扫描二维码需要相机权限</string>
     <string name="qr_scan_failed">未能扫描二维码</string>
+    <string name="delete_apk_on_install">安装完成后删除安装包</string>
+    <string name="delete_apk_on_install_summary">在软件安装成功后自动删除安装包</string>
 </resources>

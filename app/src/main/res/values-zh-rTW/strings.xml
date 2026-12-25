@@ -283,4 +283,6 @@
     <string name="scan_qr_code">掃描 QR code</string>
     <string name="qr_camera_permission_required">需要相機權限才能掃描 QR codes</string>
     <string name="qr_scan_failed">QR code 掃描失敗</string>
+    <string name="delete_apk_on_install">安裝後刪除 APK</string>
+    <string name="delete_apk_on_install_summary">成功安裝後自動刪除 APK 檔案</string>
 </resources>

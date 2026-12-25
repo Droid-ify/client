@@ -243,4 +243,6 @@
     <string name="action_enable_repo">Aktivera</string>
     <string name="copy_error_details">Kopiera felmeddelandet till urklipp</string>
     <string name="copied_to_clipboard">Kopierad</string>
+    <string name="delete_apk_on_install">Radera APK-filen efter installation</string>
+    <string name="delete_apk_on_install_summary">Ta bort APK-filer automatiskt vid lyckade installationer</string>
 </resources>

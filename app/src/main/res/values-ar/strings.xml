@@ -298,4 +298,6 @@
     <string name="scan_qr_code">امسح رمز QR</string>
     <string name="qr_camera_permission_required">يلزم الحصول على إذن الكاميرا لمسح رموز QR</string>
     <string name="qr_scan_failed">فشل مسح رمز QR</string>
+    <string name="delete_apk_on_install">احذف APK عند التثبيت</string>
+    <string name="delete_apk_on_install_summary">احذف ملفات APK تلقائيًا بعد التثبيت الناجح</string>
 </resources>

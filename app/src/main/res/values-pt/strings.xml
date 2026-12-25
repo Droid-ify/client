@@ -289,4 +289,6 @@
     <string name="scan_qr_code">Digitalizar código QR</string>
     <string name="qr_camera_permission_required">Requer acesso à câmara para poder digitalizar códigos QR</string>
     <string name="qr_scan_failed">Erro ao digitalizar o código QR</string>
+    <string name="delete_apk_on_install">Eliminar APK após a instalação</string>
+    <string name="delete_apk_on_install_summary">Eliminar ficheiro APK após a instalação com sucesso</string>
 </resources>

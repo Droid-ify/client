@@ -73,6 +73,8 @@ interface SettingsRepository {
 
     suspend fun isRepoEnabled(repoId: Int): Boolean
 
+    suspend fun setDeleteApkOnInstall(enable: Boolean)
+
     suspend fun setDownloadStatisticsEnabled(enabled: Boolean)
 
     suspend fun clearDownloadStatsLastModified()

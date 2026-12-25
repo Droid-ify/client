@@ -272,4 +272,6 @@
     <string name="rb_badge_unknown">Nezināms stāvoklis</string>
     <string name="custom_buttons_section">Lietotnes detalizētas informācijas saites</string>
     <string name="downloading_rb_logs">Lejupielādē atkārtojamības žurnālus</string>
+    <string name="delete_apk_on_install">Dzēst APK pēc uzstādīšanas</string>
+    <string name="delete_apk_on_install_summary">Automātiski dzēš APK datnes pēc veiksmīgas uzstādīšanas</string>
 </resources>

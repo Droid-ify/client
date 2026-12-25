@@ -283,4 +283,6 @@
     <string name="custom_buttons_export">Elporti butonojn</string>
     <string name="custom_buttons_import">Enporti butonojn</string>
     <string name="custom_buttons_imported">Propraj butonoj enportitaj</string>
+    <string name="delete_apk_on_install">Forigi dosieron APK post instalado</string>
+    <string name="delete_apk_on_install_summary">Aŭtomate forigi dosierojn APK post sukcesa instalado</string>
 </resources>
