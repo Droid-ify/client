@@ -1,0 +1,11 @@
+Security:
+- Various installer security improvements
+
+Fixed:
+- Install failures, incl. Android 11 and below: @Ephemera42
+- Settings import on older devices
+- en-SHAW overriding English
+- Delete APK on install logic, also enabled by default
+- Varios freezes and crashes
+
+Full changelog: https://github.com/Droid-ify/client/releases/tag/v0.7.9
