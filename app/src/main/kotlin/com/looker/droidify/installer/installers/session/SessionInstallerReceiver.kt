@@ -4,7 +4,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageInstaller
-import android.os.Build
+import com.looker.droidify.InstallActivity
 import com.looker.droidify.R
 import com.looker.droidify.data.model.toPackageName
 import com.looker.droidify.installer.InstallManager
@@ -13,7 +13,6 @@ import com.looker.droidify.utility.common.Constants.NOTIFICATION_CHANNEL_INSTALL
 import com.looker.droidify.utility.common.createNotificationChannel
 import com.looker.droidify.utility.common.extension.getPackageName
 import com.looker.droidify.utility.common.extension.notificationManager
-import com.looker.droidify.utility.getParcelableCompat
 import com.looker.droidify.utility.getParcelableExtraCompat
 import com.looker.droidify.utility.notifications.createInstallNotification
 import com.looker.droidify.utility.notifications.installNotification
@@ -40,7 +39,7 @@ class SessionInstallerReceiver : BroadcastReceiver() {
                 it.putExtra(Intent.EXTRA_INSTALLER_PACKAGE_NAME, "com.android.vending")
                 it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
-                context.startActivity(it)
+                InstallActivity.launchPrompt(context, it)
             }
         } else {
             notifyStatus(intent, context)

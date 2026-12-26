@@ -156,6 +156,14 @@
 
         </activity>
 
+        <activity
+            android:name=".InstallActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.NoDisplay" />
+
         <service
             android:name=".service.SyncService"
             android:foregroundServiceType="dataSync" />

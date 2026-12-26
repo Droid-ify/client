@@ -15,7 +15,6 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.commit
 import androidx.lifecycle.lifecycleScope
 import com.google.android.material.R as MaterialR
-import com.looker.droidify.data.model.toPackageName
 import com.looker.droidify.database.CursorOwner
 import com.looker.droidify.datastore.SettingsRepository
 import com.looker.droidify.datastore.extension.getThemeRes
@@ -23,8 +22,6 @@ import com.looker.droidify.datastore.extension.isAmoledTheme
 import com.looker.droidify.datastore.extension.isDarkTheme
 import com.looker.droidify.datastore.model.Theme
 import com.looker.droidify.datastore.get
-import com.looker.droidify.installer.InstallManager
-import com.looker.droidify.installer.model.InstallItem
 import com.looker.droidify.ui.appDetail.AppDetailFragment
 import com.looker.droidify.ui.favourites.FavouritesFragment
 import com.looker.droidify.ui.repository.EditRepositoryFragment
@@ -37,8 +34,6 @@ import com.looker.droidify.utility.common.SdkCheck
 import com.looker.droidify.utility.common.deeplinkType
 import com.looker.droidify.utility.common.extension.homeAsUp
 import com.looker.droidify.utility.common.extension.inputManager
-import com.looker.droidify.utility.common.cache.Cache
-import com.looker.droidify.utility.common.getInstallPackageName
 import com.looker.droidify.utility.common.requestNotificationPermission
 import com.looker.droidify.utility.getParcelableArrayListCompat
 import dagger.hilt.EntryPoint
@@ -46,7 +41,6 @@ import dagger.hilt.InstallIn
 import dagger.hilt.android.AndroidEntryPoint
 import dagger.hilt.android.EntryPointAccessors
 import dagger.hilt.components.SingletonComponent
-import javax.inject.Inject
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -58,17 +52,10 @@ class MainActivity : AppCompatActivity() {
     companion object {
         private const val STATE_FRAGMENT_STACK = "fragmentStack"
         const val ACTION_UPDATES = "${BuildConfig.APPLICATION_ID}.intent.action.UPDATES"
-        const val ACTION_INSTALL = "${BuildConfig.APPLICATION_ID}.intent.action.INSTALL"
-        const val EXTRA_CACHE_FILE_NAME =
-            "${BuildConfig.APPLICATION_ID}.intent.extra.CACHE_FILE_NAME"
-        const val EXTRA_APP_NAME = "${BuildConfig.APPLICATION_ID}.intent.extra.APP_NAME"
     }
 
     private val notificationPermission =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
-
-    @Inject
-    lateinit var installer: InstallManager
 
     @Parcelize
     private class FragmentStackItem(
@@ -269,21 +256,6 @@ class MainActivity : AppCompatActivity() {
                 val tabsFragment = currentFragment as TabsFragment
                 tabsFragment.selectUpdates()
                 backHandler()
-            }
-
-            ACTION_INSTALL -> {
-                val packageName = intent.getInstallPackageName
-                if (!packageName.isNullOrEmpty()) {
-                    navigateProduct(packageName)
-                    val cacheFile = intent.getStringExtra(EXTRA_CACHE_FILE_NAME)
-                        ?.takeIf(Cache::isReleaseFileName) ?: return
-                    val installItem = InstallItem(
-                        packageName = packageName.toPackageName(),
-                        appName = intent.getStringExtra(EXTRA_APP_NAME) ?: packageName,
-                        installFileName = cacheFile,
-                    )
-                    lifecycleScope.launch { installer install installItem }
-                }
             }
 
             Intent.ACTION_VIEW -> {

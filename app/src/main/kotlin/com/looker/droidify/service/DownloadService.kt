@@ -7,6 +7,7 @@ import android.util.Log
 import androidx.core.app.NotificationCompat
 import androidx.core.net.toUri
 import com.looker.droidify.BuildConfig
+import com.looker.droidify.InstallActivity
 import com.looker.droidify.MainActivity
 import com.looker.droidify.R.string.connection_error_DESC
 import com.looker.droidify.R.string.could_not_download_FORMAT
@@ -294,13 +295,12 @@ class DownloadService : ConnectionService<DownloadService.Binder>() {
     }
 
     private fun showNotificationInstall(task: Task) {
-        val intent = Intent(this, MainActivity::class.java)
-            .setAction(MainActivity.ACTION_INSTALL)
-            .setData("package:${task.packageName}".toUri())
-            .putExtra(MainActivity.EXTRA_CACHE_FILE_NAME, task.release.cacheFileName)
-            .putExtra(MainActivity.EXTRA_APP_NAME, task.name)
-            .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-            .toPendingIntent(this)
+        val intent = InstallActivity.installPendingIntent(
+            context = this,
+            packageName = task.packageName,
+            appName = task.name,
+            cacheFileName = task.release.cacheFileName,
+        )
         val notification = createInstallNotification(
             appName = task.name,
             state = InstallState.Pending,

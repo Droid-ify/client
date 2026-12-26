@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import androidx.core.net.toUri
+import com.looker.droidify.InstallActivity
 import com.looker.droidify.R
 import com.looker.droidify.data.model.PackageName
 import com.looker.droidify.datastore.model.LegacyInstallerComponent
@@ -48,7 +49,7 @@ class LegacyInstaller(
             installIntent
         }
         return try {
-            context.startActivity(intent)
+            InstallActivity.launchPrompt(context, intent, installItem.packageName)
             InstallState.Installed
         } catch (e: Exception) {
             Log.e(TAG, "Failed to launch installer for ${installItem.packageName.name}", e)
@@ -63,8 +64,9 @@ class LegacyInstaller(
 @Suppress("DEPRECATION")
 fun Context.uninstallPackage(packageName: PackageName) {
     try {
-        startActivity(
-            intent(Intent.ACTION_UNINSTALL_PACKAGE) {
+        InstallActivity.launchPrompt(
+            context = this,
+            prompt = intent(Intent.ACTION_UNINSTALL_PACKAGE) {
                 data = "package:${packageName.name}".toUri()
                 flags = Intent.FLAG_ACTIVITY_NEW_TASK
             },
